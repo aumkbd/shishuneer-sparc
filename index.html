@@ -1,0 +1,1482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shishuneer Preschool &amp; Autism Research Center (SPARC)</title>
+<meta name="description" content="Shishuneer Preschool and Autism Research Center — a non-profit school in Savar for children with autism, run by Together for Tomorrow Ltd.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Karla:wght@400;500;600;700&family=Baloo+Da+2:wght@500;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FAF5EC;
+    --cream-deep:#F1E9D8;
+    --teal:#234C43;
+    --teal-deep:#152E28;
+    --sage:#B9CBB2;
+    --sage-deep:#7FA593;
+    --coral:#E8935B;
+    --coral-deep:#D97840;
+    --ink:#26312C;
+    --line:#D8CDB3;
+    --white:#FFFFFF;
+    --radius-card: 4px 18px 4px 18px;
+    --shadow: 0 10px 30px -14px rgba(21,46,40,0.28);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:'Karla', sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{
+    font-family:'Fraunces', serif;
+    color:var(--teal-deep);
+    margin:0 0 .4em 0;
+    font-weight:600;
+    letter-spacing:-0.01em;
+  }
+  p{max-width:62ch;}
+  a{color:inherit;}
+  img,svg{max-width:100%;display:block;}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px;}
+  button{font-family:inherit;cursor:pointer;}
+  :focus-visible{outline:3px solid var(--coral);outline-offset:2px;}
+  @media (prefers-reduced-motion: reduce){ *{animation-duration:.001ms !important; transition-duration:.001ms !important;} }
+
+  /* Bangla type swap */
+  body.lang-bn h1, body.lang-bn h2, body.lang-bn h3, body.lang-bn h4{
+    font-family:'Baloo Da 2','Fraunces',serif;
+  }
+  body.lang-bn, body.lang-bn p, body.lang-bn button, body.lang-bn a, body.lang-bn li,
+  body.lang-bn label, body.lang-bn input, body.lang-bn textarea, body.lang-bn select,
+  body.lang-bn td, body.lang-bn th, body.lang-bn span{
+    font-family:'Hind Siliguri','Karla',sans-serif;
+  }
+
+  /* ---------- Top bar ---------- */
+  .topbar{
+    background:var(--teal-deep);color:var(--cream);
+    font-size:13.5px;
+  }
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding:7px 24px;gap:16px;flex-wrap:wrap;}
+  .topbar a{text-decoration:none;color:var(--cream);opacity:.92;}
+  .topbar a:hover{opacity:1;text-decoration:underline;}
+  .topbar-links{display:flex;gap:16px;align-items:center;}
+  .lang-switch{display:flex;gap:4px;background:rgba(250,245,236,.12);border-radius:16px;padding:3px;}
+  .lang-switch button{
+    background:none;border:none;color:var(--cream);opacity:.75;font-size:12.5px;font-weight:700;
+    padding:4px 11px;border-radius:14px;
+  }
+  .lang-switch button.active{background:var(--coral);color:var(--teal-deep);opacity:1;}
+
+  /* ---------- Nav ---------- */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(250,245,236,0.96);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  nav.wrap{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;gap:18px;}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;}
+  .brand-mark{width:44px;height:44px;flex:none;}
+  .brand-text{display:flex;flex-direction:column;line-height:1.15;}
+  .brand-text .en{font-family:'Fraunces',serif;font-weight:600;font-size:17px;color:var(--teal-deep);}
+  .brand-text .bn{font-size:12px;color:var(--teal);opacity:.85;}
+  .navlinks{display:flex;gap:2px;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+  .navlinks button{
+    background:none;border:none;padding:9px 13px;border-radius:20px;
+    font-size:14.5px;font-weight:600;color:var(--teal-deep);
+  }
+  .navlinks button:hover{background:var(--sage);}
+  .navlinks button.active{background:var(--teal);color:var(--cream);}
+  .navcta{display:flex;align-items:center;gap:10px;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:10px 20px;border-radius:24px;border:none;
+    font-weight:700;font-size:14.5px;text-decoration:none;
+    transition:transform .15s ease;
+  }
+  .btn:hover{transform:translateY(-1px);}
+  .btn-primary{background:var(--coral);color:var(--teal-deep);}
+  .btn-primary:hover{background:var(--coral-deep);}
+  .btn-outline{background:transparent;border:1.5px solid var(--teal);color:var(--teal-deep);}
+  .btn-outline:hover{background:var(--teal);color:var(--cream);}
+  .menu-toggle{display:none;background:none;border:1.5px solid var(--teal);border-radius:10px;padding:8px 10px;}
+  .menu-toggle span{display:block;width:20px;height:2px;background:var(--teal-deep);margin:4px 0;}
+
+  @media (max-width:920px){
+    .navlinks{
+      position:fixed;inset:0 0 0 auto;top:0;height:100vh;width:min(78vw,320px);
+      background:var(--cream);flex-direction:column;padding:90px 26px 26px;
+      transform:translateX(100%);transition:transform .28s ease;box-shadow:-10px 0 30px rgba(0,0,0,.15);
+      z-index:60;
+    }
+    .navlinks.open{transform:translateX(0);}
+    .navlinks button{width:100%;text-align:left;padding:13px 14px;font-size:16px;}
+    .menu-toggle{display:block;}
+    .navcta .btn-outline{display:none;}
+  }
+
+  /* ---------- Pages ---------- */
+  main{display:block;}
+  .page{display:none;}
+  .page.active{display:block;animation:fadein .4s ease;}
+  @keyframes fadein{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:translateY(0);}}
+
+  section{padding:64px 0;}
+  .section-tight{padding:44px 0;}
+  .section-alt{background:var(--cream-deep);}
+  .eyebrow{color:var(--coral-deep);font-weight:700;font-size:13.5px;margin-bottom:10px;}
+  .lede{font-size:19px;color:var(--teal-deep);opacity:.92;max-width:60ch;}
+
+  /* Hero */
+  .hero{
+    padding:72px 0 56px;
+    background:
+      radial-gradient(700px 420px at 88% -10%, rgba(185,203,178,.55), transparent 60%),
+      var(--cream);
+    overflow:hidden;
+  }
+  .hero .wrap{display:grid;grid-template-columns:1.15fr 0.95fr;gap:48px;align-items:center;}
+  .hero h1{font-size:clamp(34px,4.4vw,54px);line-height:1.06;}
+  .hero .bn-tag{font-size:16px;color:var(--teal);opacity:.85;margin-bottom:14px;display:block;}
+  .hero-actions{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap;}
+  .hero-stats{display:flex;gap:28px;margin-top:38px;flex-wrap:wrap;}
+  .hero-stats div{min-width:110px;}
+  .hero-stats strong{display:block;font-family:'Fraunces',serif;font-size:26px;color:var(--teal-deep);}
+  .hero-stats span{font-size:13px;color:var(--ink);opacity:.75;}
+  .hero-art{position:relative;}
+
+  @media (max-width:860px){
+    .hero .wrap{grid-template-columns:1fr;}
+    .hero-art{order:-1;max-width:340px;margin:0 auto;}
+  }
+
+  /* Cards / grids */
+  .grid{display:grid;gap:22px;}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .grid-2{grid-template-columns:repeat(2,1fr);}
+  .grid-4{grid-template-columns:repeat(4,1fr);}
+  @media (max-width:900px){.grid-3,.grid-4{grid-template-columns:repeat(2,1fr);} }
+  @media (max-width:600px){.grid-2,.grid-3,.grid-4{grid-template-columns:1fr;} }
+
+  .card{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:var(--radius-card);
+    padding:26px 24px;
+  }
+  .card h3{font-size:19px;margin-bottom:8px;}
+  .card p{font-size:14.8px;margin:0;}
+  .icon-badge{
+    width:46px;height:46px;border-radius:50%;background:var(--sage);
+    display:flex;align-items:center;justify-content:center;margin-bottom:14px;
+  }
+  .icon-badge svg{width:24px;height:24px;}
+
+  .pill{display:inline-block;padding:4px 12px;border-radius:20px;background:var(--sage);color:var(--teal-deep);font-size:12.5px;font-weight:700;}
+
+  /* Team */
+  .person{background:var(--white);border:1px solid var(--line);border-radius:var(--radius-card);padding:22px;display:flex;gap:16px;align-items:flex-start;}
+  .person .avatar{width:58px;height:58px;border-radius:50%;flex:none;background:var(--coral);display:flex;align-items:center;justify-content:center;color:var(--white);font-family:'Fraunces',serif;font-weight:700;font-size:20px;}
+  .person h4{margin:0 0 2px;font-family:'Fraunces',serif;font-size:16.5px;color:var(--teal-deep);}
+  .person .role{font-size:12.5px;color:var(--coral-deep);font-weight:700;margin-bottom:6px;display:block;}
+  .person p{font-size:13.8px;margin:0;}
+
+  /* Fees table */
+  .fee-table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--white);}
+  table.fees{border-collapse:collapse;width:100%;min-width:760px;font-size:14px;}
+  table.fees th, table.fees td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;}
+  table.fees th{background:var(--teal);color:var(--cream);font-family:'Fraunces',serif;font-weight:600;font-size:15px;}
+  body.lang-bn table.fees th{font-family:'Baloo Da 2','Fraunces',serif;}
+  table.fees tr:last-child td{border-bottom:none;}
+  table.fees tr:nth-child(even) td{background:var(--cream-deep);}
+  .cat-badge{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--coral);color:var(--white);font-family:'Fraunces',serif;font-weight:700;margin-right:8px;}
+  .note-box{background:var(--sage);border-radius:var(--radius-card);padding:20px 22px;margin-top:22px;}
+  .note-box p{margin:0;font-size:14.5px;}
+
+  /* Timeline / steps */
+  .steps{list-style:none;margin:0;padding:0;counter-reset:step;}
+  .steps li{display:flex;gap:18px;padding:18px 0;border-bottom:1px dashed var(--line);}
+  .steps li:last-child{border-bottom:none;}
+  .steps .num{counter-increment:step;content:counter(step);flex:none;width:38px;height:38px;border-radius:50%;background:var(--teal);color:var(--cream);display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-weight:700;}
+  .steps .num::before{content:counter(step);}
+
+  /* Downloads / shop */
+  .resource-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius-card);padding:24px;display:flex;flex-direction:column;gap:12px;}
+  .resource-card .filetag{align-self:flex-start;background:var(--cream-deep);color:var(--teal-deep);font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:6px;letter-spacing:.03em;}
+  .product-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius-card);overflow:hidden;display:flex;flex-direction:column;}
+  .product-thumb{aspect-ratio:4/3;background:var(--sage);display:flex;align-items:center;justify-content:center;}
+  .product-thumb svg{width:64px;height:64px;}
+  .product-body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1;}
+  .price{font-family:'Fraunces',serif;font-weight:700;color:var(--coral-deep);font-size:18px;}
+  .product-body p{font-size:13.8px;}
+
+  /* Gallery-ish facility blocks */
+  .facility{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;}
+  .facility.reverse{direction:rtl;}
+  .facility.reverse > *{direction:ltr;}
+  @media (max-width:800px){.facility{grid-template-columns:1fr;}}
+
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;}
+  @media (max-width:800px){.contact-grid{grid-template-columns:1fr;}}
+  .contact-item{display:flex;gap:14px;margin-bottom:20px;}
+  .contact-item .ic{width:40px;height:40px;border-radius:50%;background:var(--sage);flex:none;display:flex;align-items:center;justify-content:center;}
+  .map-frame{border-radius:var(--radius-card);overflow:hidden;border:1px solid var(--line);height:260px;}
+  form.inquiry{display:flex;flex-direction:column;gap:14px;}
+  form.inquiry label{font-size:13px;font-weight:700;color:var(--teal-deep);margin-bottom:5px;display:block;}
+  form.inquiry input, form.inquiry select, form.inquiry textarea{
+    width:100%;padding:11px 13px;border-radius:10px;border:1.5px solid var(--line);
+    font-family:inherit;font-size:14.5px;background:var(--white);color:var(--ink);
+  }
+  form.inquiry textarea{min-height:100px;resize:vertical;}
+
+  /* Section headers reused */
+  .section-head{max-width:640px;margin-bottom:36px;}
+
+  footer{background:var(--teal-deep);color:var(--cream);padding:52px 0 26px;margin-top:20px;}
+  footer .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:32px;}
+  footer h5{color:var(--cream);font-family:'Fraunces',serif;font-size:15px;margin:0 0 14px;}
+  body.lang-bn footer h5{font-family:'Baloo Da 2','Fraunces',serif;}
+  footer p, footer li, footer a{font-size:13.6px;color:rgba(250,245,236,.82);}
+  footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:9px;}
+  footer a{text-decoration:none;}
+  footer a:hover{text-decoration:underline;color:var(--cream);}
+  .foot-bottom{border-top:1px solid rgba(250,245,236,.18);margin-top:36px;padding-top:20px;}
+  .foot-bottom .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;display:grid;grid-template-columns:1fr;}
+  @media (max-width:800px){footer .wrap{grid-template-columns:1fr 1fr;}}
+  @media (max-width:520px){footer .wrap{grid-template-columns:1fr;}}
+
+  .toast{
+    position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(140%);
+    background:var(--teal-deep);color:var(--cream);padding:13px 22px;border-radius:30px;
+    font-size:14px;font-weight:600;box-shadow:var(--shadow);z-index:100;transition:transform .3s ease;
+    max-width:88vw;text-align:center;
+  }
+  .toast.show{transform:translateX(-50%) translateY(0);}
+
+  .curric-list{list-style:none;margin:0;padding:0;display:grid;gap:12px;}
+  .curric-list li{display:flex;gap:12px;align-items:flex-start;font-size:14.8px;}
+  .curric-list svg{flex:none;width:20px;height:20px;margin-top:2px;color:var(--coral-deep);}
+
+  /* Fund raising */
+  .give-icon{background:var(--coral);}
+  .give-icon svg{stroke:#FFFFFF;}
+  .bank-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius-card);padding:28px 26px;}
+  .bank-row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 0;border-bottom:1px dashed var(--line);}
+  .bank-row:last-child{border-bottom:none;}
+  .bank-row .k{font-size:12.5px;font-weight:700;color:var(--teal);opacity:.8;text-transform:uppercase;letter-spacing:.03em;}
+  .bank-row .v{font-size:15.5px;font-weight:600;color:var(--teal-deep);text-align:right;}
+  .copy-btn{
+    background:var(--cream-deep);border:1px solid var(--line);border-radius:14px;
+    padding:4px 12px;font-size:12px;font-weight:700;color:var(--teal-deep);margin-left:10px;
+  }
+  .copy-btn:hover{background:var(--sage);}
+  .trans-list{list-style:none;margin:0;padding:0;display:grid;gap:12px;}
+  .trans-list li{display:flex;gap:12px;align-items:flex-start;font-size:14.8px;}
+  .trans-list svg{flex:none;width:20px;height:20px;margin-top:2px;color:var(--sage-deep);}
+  .give-cta{background:var(--teal);border-radius:var(--radius-card);padding:44px 36px;text-align:center;color:var(--cream);}
+  .give-cta h2{color:var(--cream);}
+  .give-cta p{color:var(--cream);opacity:.88;margin:0 auto 22px;}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span data-i18n="topbar.tag">শিশুনীড় স্পেশাল স্কুল অ্যান্ড অটিজম রিসার্চ সেন্টার &nbsp;·&nbsp; A non-profit project of Together for Tomorrow Ltd.</span>
+    <div class="topbar-links">
+      <a href="tel:+8801736035196">01736-035196</a>
+      <a href="https://www.facebook.com/p/Shishuneer-Preschool-Autism-Research-Centre-SPARC-61585400366270/" target="_blank" rel="noopener" data-i18n="topbar.fb">Facebook</a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" id="langEnBtn" class="active" onclick="setLang('en')">EN</button>
+        <button type="button" id="langBnBtn" onclick="setLang('bn')">বাংলা</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<header class="site">
+  <nav class="wrap">
+    <a href="#" class="brand" data-nav="home">
+      <svg class="brand-mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="24" cy="24" r="23" fill="#234C43"/>
+        <path d="M24 10c-3 4-3 8 0 12 3-4 3-8 0-12Z" fill="#E8935B"/>
+        <path d="M13 22c3-3 7-3 11 0-3 3.5-7 4-11 0Z" fill="#B9CBB2"/>
+        <path d="M35 22c-3-3-7-3-11 0 3 3.5 7 4 11 0Z" fill="#B9CBB2"/>
+        <path d="M24 22v16M18 38c1.5-3 4-4 6-4s4.5 1 6 4" stroke="#FAF5EC" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-text">
+        <span class="en">Shishuneer SPARC</span>
+        <span class="bn">Preschool &amp; Autism Research Center</span>
+      </span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+
+    <ul class="navlinks" id="navLinks">
+      <li><button data-nav="home" data-i18n="nav.home">Home</button></li>
+      <li><button data-nav="about" data-i18n="nav.about">About Us</button></li>
+      <li><button data-nav="programs" data-i18n="nav.programs">Programs</button></li>
+      <li><button data-nav="team" data-i18n="nav.team">Our Team</button></li>
+      <li><button data-nav="fees" data-i18n="nav.fees">Fees &amp; Categories</button></li>
+      <li><button data-nav="admissions" data-i18n="nav.admissions">Admissions</button></li>
+      <li><button data-nav="fundraising" data-i18n="nav.fundraising">Fund Raising</button></li>
+      <li><button data-nav="downloads" data-i18n="nav.downloads">Downloads</button></li>
+      <li><button data-nav="shop" data-i18n="nav.shop">Shop</button></li>
+      <li><button data-nav="contact" data-i18n="nav.contact">Contact</button></li>
+    </ul>
+
+    <div class="navcta">
+      <button class="btn btn-outline" data-nav="contact" data-i18n="cta.contact">Contact</button>
+      <button class="btn btn-primary" data-nav="admissions" data-i18n="cta.apply">Apply Now</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<!-- ================= HOME ================= -->
+<section class="page active" id="home">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="bn-tag">শিশুনীড় স্পেশাল স্কুল অ্যান্ড অটিজম রিসার্চ সেন্টার</span>
+        <h1 data-i18n="home.hero.h1">A gentle, expert start for every autistic child in Savar.</h1>
+        <p class="lede" style="margin-top:16px;" data-i18n="home.hero.p">Shishuneer Preschool &amp; Autism Research Center (SPARC) blends preschool education with therapy and family support — built by physicians who have worked alongside autistic children for years, so that no family has to figure this out alone.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" data-nav="admissions" data-i18n="home.hero.cta1">Start Admission</button>
+          <button class="btn btn-outline" data-nav="programs" data-i18n="home.hero.cta2">Explore Programs</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>Feb 2026</strong><span data-i18n="home.hero.stat1">Established in Savar</span></div>
+          <div><strong>5</strong><span data-i18n="home.hero.stat2">Fee categories, A–E</span></div>
+          <div><strong>13+</strong><span data-i18n="home.hero.stat3">Teachers &amp; therapists on site</span></div>
+          <div><strong>2</strong><span data-i18n="home.hero.stat4">storeys + rooftop &amp; play area</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <svg viewBox="0 0 420 400" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="210" cy="360" rx="170" ry="18" fill="#B9CBB2" opacity="0.5"/>
+          <rect x="70" y="140" width="200" height="200" rx="10" fill="#FFFFFF" stroke="#234C43" stroke-width="3"/>
+          <rect x="70" y="90" width="200" height="55" rx="8" fill="#234C43"/>
+          <rect x="95" y="180" width="46" height="46" rx="6" fill="#E8935B"/>
+          <rect x="160" y="180" width="46" height="46" rx="6" fill="#B9CBB2"/>
+          <rect x="225" y="180" width="26" height="46" rx="6" fill="#7FA593"/>
+          <rect x="95" y="250" width="46" height="46" rx="6" fill="#7FA593"/>
+          <rect x="160" y="250" width="90" height="90" rx="6" fill="#F1E9D8" stroke="#234C43" stroke-width="2"/>
+          <path d="M175 340v-46h60v46" stroke="#234C43" stroke-width="2" fill="none"/>
+          <rect x="270" y="100" width="80" height="130" rx="8" fill="#F1E9D8" stroke="#234C43" stroke-width="3"/>
+          <circle cx="60" cy="110" r="26" fill="#E8935B"/>
+          <path d="M300 60c15-20 45-20 55 5-15 10-40 8-55-5Z" fill="#7FA593"/>
+          <circle cx="330" cy="45" r="8" fill="#E8935B"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="home.why.eyebrow">Why families choose SPARC</span>
+        <h2 data-i18n="home.why.h2">Equal care, whatever a family can afford.</h2>
+        <p data-i18n="home.why.p">Every student, in every fee category, receives the same standard of basic therapy, education, safety and dignity. Categories only change the intensity of extra one-on-one support — never the quality of care.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="#234C43" stroke-width="2"><path d="M12 21c-4-3-9-6-9-11a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 5-5 8-9 11Z"/></svg></div>
+          <h3 data-i18n="home.why.c1.h">Founded by physicians</h3>
+          <p data-i18n="home.why.c1.p">Built by a group of doctor-shareholders of Together for Tomorrow Ltd. who have treated and supported autistic children for years — clinical understanding shapes everything we do.</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="#234C43" stroke-width="2"><path d="M4 19V6a2 2 0 0 1 2-2h9l5 5v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M9 9h6M9 13h6M9 17h3"/></svg></div>
+          <h3 data-i18n="home.why.c2.h">Our own curriculum</h3>
+          <p data-i18n="home.why.c2.p">A pre-academic curriculum designed in-house to prepare children to join and cope confidently within mainstream school classrooms.</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="#234C43" stroke-width="2"><path d="M17 20v-1a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v1"/><circle cx="10" cy="7" r="3.2"/><path d="M22 20v-1a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <h3 data-i18n="home.why.c3.h">Families included, too</h3>
+          <p data-i18n="home.why.c3.p">A dedicated parent-training track builds parents into confident, expert co-educators — because progress continues long after pick-up.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap">
+      <div class="facility">
+        <div>
+          <span class="eyebrow" data-i18n="home.building.eyebrow">Our building</span>
+          <h2 data-i18n="home.building.h2">A home built for growing, not just studying.</h2>
+          <p data-i18n="home.building.p">Our two-storeyed school in Savar was set up for this purpose from the ground up — bright therapy and classrooms, a rooftop area for calm-down time and sensory play, and a small playground right beside the building for open-air activity.</p>
+        </div>
+        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+          <rect x="30" y="60" width="240" height="200" rx="8" fill="#FFFFFF" stroke="#234C43" stroke-width="3"/>
+          <rect x="30" y="30" width="240" height="34" rx="6" fill="#7FA593"/>
+          <rect x="55" y="90" width="50" height="50" rx="6" fill="#E8935B"/>
+          <rect x="125" y="90" width="50" height="50" rx="6" fill="#B9CBB2"/>
+          <rect x="195" y="90" width="50" height="50" rx="6" fill="#7FA593"/>
+          <rect x="55" y="160" width="50" height="50" rx="6" fill="#B9CBB2"/>
+          <rect x="125" y="160" width="90" height="90" fill="#F1E9D8" stroke="#234C43" stroke-width="2"/>
+          <rect x="195" y="160" width="50" height="50" rx="6" fill="#E8935B"/>
+          <circle cx="320" cy="230" r="34" fill="#B9CBB2"/>
+          <path d="M300 230h40M320 210v40" stroke="#234C43" stroke-width="3"/>
+          <path d="M40 60c8-16 20-16 28 0" stroke="#234C43" stroke-width="2" fill="none"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head" style="margin:0 auto 36px;text-align:center;max-width:600px;">
+        <span class="eyebrow" data-i18n="home.contact.eyebrow">Get in touch</span>
+        <h2 data-i18n="home.contact.h2">We are always glad to speak with a family.</h2>
+        <p style="margin:0 auto;" data-i18n="home.contact.p">Call, visit, or send an admission enquiry — our team will walk you through the right category and program for your child.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card" style="text-align:center;">
+          <div class="icon-badge" style="margin:0 auto 14px;"><svg viewBox="0 0 24 24" fill="none" stroke="#234C43" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2Z"/></svg></div>
+          <h3 data-i18n="home.contact.c1.h">Call the office</h3>
+          <p>01736-035196<br>01854-953131</p>
+        </div>
+        <div class="card" style="text-align:center;">
+          <div class="icon-badge" style="margin:0 auto 14px;"><svg viewBox="0 0 24 24" fill="none" stroke="#234C43" stroke-width="2"><path d="M12 21s-7-5.2-9.3-9.4A6 6 0 0 1 12 4a6 6 0 0 1 9.3 7.6C19 15.8 12 21 12 21Z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
+          <h3 data-i18n="home.contact.c2.h">Visit us</h3>
+          <p>9/3 Shaopara, Talbag (Muktir Mor, near Mukti Clinic), Savar, Dhaka-1343</p>
+        </div>
+        <div class="card" style="text-align:center;">
+          <div class="icon-badge" style="margin:0 auto 14px;"><svg viewBox="0 0 24 24" fill="none" stroke="#234C43" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/></svg></div>
+          <h3 data-i18n="home.contact.c3.h">Office hours</h3>
+          <p><span data-i18n="common.days">Sunday – Thursday</span><br><span data-i18n="common.hours">9:00 AM – 4:00 PM</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="page" id="about">
+  <section class="section-tight">
+    <div class="wrap">
+      <span class="eyebrow" data-i18n="about.eyebrow">About SPARC</span>
+      <h1 style="font-size:clamp(28px,3.6vw,42px);max-width:16ch;" data-i18n="about.h1">Started by physicians who had already spent years with autistic children.</h1>
+      <p class="lede" data-i18n="about.lede">Shishuneer Preschool and Autism Research Center was established on 22 February 2026 in Savar, as a non-profit project of Together for Tomorrow Ltd. (TFT) — a company formed by twenty doctor-shareholders. Several of TFT's founding physicians had worked with autistic children for years before starting SPARC, and that clinical experience shapes how the school is run, priced and staffed.</p>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap">
+      <div class="grid grid-2">
+        <div class="card">
+          <span class="eyebrow" data-i18n="about.mission.eyebrow">Our mission</span>
+          <h3 style="font-size:22px;" data-i18n="about.mission.h">Equal dignity, adjustable cost.</h3>
+          <p data-i18n="about.mission.p">We believe a child's access to good therapy and education should not depend on a family's income. SPARC's five-category fee structure lets families pay according to what they can afford, while every child — in every category — receives the same basic standard of education, therapy, safety and respect.</p>
+        </div>
+        <div class="card">
+          <span class="eyebrow" data-i18n="about.approach.eyebrow">Our approach</span>
+          <h3 style="font-size:22px;" data-i18n="about.approach.h">Bridge to mainstream school.</h3>
+          <p data-i18n="about.approach.p">SPARC runs its own pre-academic curriculum, built specifically to help autistic children develop the academic, social and self-help skills they need to cope confidently alongside mainstream school students later on.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="facility reverse">
+        <div>
+          <span class="eyebrow" data-i18n="about.home.eyebrow">Our home in Savar</span>
+          <h2 data-i18n="about.home.h2">Room to learn, and room to breathe.</h2>
+          <p data-i18n="about.home.p">Our dedicated, two-storeyed school building was purpose-built for this work. Classrooms and therapy rooms sit alongside a rooftop area used for calming, sensory and outdoor-feeling activity, and a small playground beside the building gives children a place to run, climb and play between sessions.</p>
+        </div>
+        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+          <rect x="60" y="40" width="180" height="220" rx="8" fill="#FFFFFF" stroke="#234C43" stroke-width="3"/>
+          <line x1="60" y1="150" x2="240" y2="150" stroke="#234C43" stroke-width="2"/>
+          <rect x="78" y="60" width="40" height="70" rx="4" fill="#B9CBB2"/>
+          <rect x="130" y="60" width="40" height="70" rx="4" fill="#E8935B"/>
+          <rect x="182" y="60" width="40" height="70" rx="4" fill="#7FA593"/>
+          <rect x="78" y="170" width="40" height="70" rx="4" fill="#7FA593"/>
+          <rect x="130" y="170" width="40" height="70" rx="4" fill="#B9CBB2"/>
+          <rect x="182" y="170" width="40" height="70" rx="4" fill="#E8935B"/>
+          <rect x="40" y="255" width="220" height="14" fill="#B9CBB2"/>
+          <path d="M300 90c30 6 42 34 22 58-24 18-58 6-58-24 0-20 16-32 36-34Z" fill="#F1E9D8" stroke="#234C43" stroke-width="2"/>
+          <circle cx="300" cy="200" r="20" fill="#E8935B"/>
+          <path d="M280 200h40M300 180v40" stroke="#234C43" stroke-width="2.4"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="about.people.eyebrow">Our people</span>
+        <h2 data-i18n="about.people.h2">Every child is supported by a full team.</h2>
+      </div>
+      <div class="grid grid-4">
+        <div class="card" style="text-align:center;">
+          <strong style="font-family:'Fraunces',serif;font-size:26px;color:var(--teal-deep);">2</strong>
+          <p data-i18n="about.people.c1">Pre-academic teachers</p>
+        </div>
+        <div class="card" style="text-align:center;">
+          <strong style="font-family:'Fraunces',serif;font-size:26px;color:var(--teal-deep);">1 + 7</strong>
+          <p data-i18n="about.people.c2">Senior special educator, plus special educators</p>
+        </div>
+        <div class="card" style="text-align:center;">
+          <strong style="font-family:'Fraunces',serif;font-size:26px;color:var(--teal-deep);">2</strong>
+          <p data-i18n="about.people.c3">Senior paediatric consultants, on call</p>
+        </div>
+        <div class="card" style="text-align:center;">
+          <strong style="font-family:'Fraunces',serif;font-size:26px;color:var(--teal-deep);">1</strong>
+          <p data-i18n="about.people.c4">Paediatric orthopaedic surgeon, on call</p>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:26px;">
+        <button class="btn btn-outline" data-nav="team" data-i18n="about.people.cta">Meet the leadership team</button>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ================= PROGRAMS ================= -->
+<section class="page" id="programs">
+  <section class="section-tight">
+    <div class="wrap">
+      <span class="eyebrow" data-i18n="prog.eyebrow">Programs &amp; Curriculum</span>
+      <h1 style="font-size:clamp(28px,3.6vw,42px);max-width:20ch;" data-i18n="prog.h1">Therapy, academics and family support, working as one plan.</h1>
+      <p class="lede" data-i18n="prog.lede">Every child's day combines our own pre-academic curriculum with therapy sessions and regular review — organised through an Individualized Education Plan (IEP) built around that child, not a fixed timetable.</p>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap">
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="#234C43" stroke-width="2"><path d="M12 6.2C10.2 4.6 6.8 4 4 5v13c2.8-1 6.2-.4 8 1.2 1.8-1.6 5.2-2.2 8-1.2V5c-2.8-1-6.2-.4-8 1.2Z"/><path d="M12 6.2V19.2"/></svg></div>
+          <h3 data-i18n="prog.c1.h">Pre-academic curriculum</h3>
+          <p data-i18n="prog.c1.p">Our own sequence of pre-reading, pre-writing, number-sense and self-help skills, adapted to each child's pace and paired with daily academic sessions, five days a week.</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="#234C43" stroke-width="2"><path d="M12 2a4 4 0 0 0-4 4v5a4 4 0 0 0 8 0V6a4 4 0 0 0-4-4Z"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8"/></svg></div>
+          <h3 data-i18n="prog.c2.h">Occupational Therapy (OT)</h3>
+          <p data-i18n="prog.c2.p">One-to-one and small-group OT sessions, led by our lead therapist, to build motor, sensory and daily-living skills — frequency set by each child's category and IEP.</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="#234C43" stroke-width="2"><path d="M8 10a4 4 0 0 1 8 0c0 3-2 5-4 6-2-1-4-3-4-6Z"/><path d="M12 16v3M9 21h6"/></svg></div>
+          <h3 data-i18n="prog.c3.h">Speech &amp; Language Therapy (SLT)</h3>
+          <p data-i18n="prog.c3.p">Regular SLT sessions to build communication — spoken, gestural or assisted — matched to what each child needs at their current stage.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="grid grid-2">
+        <div>
+          <span class="eyebrow" data-i18n="prog.iep.eyebrow">How we plan for each child</span>
+          <h2 data-i18n="prog.iep.h2">The Individualized Education Plan (IEP)</h2>
+          <p data-i18n="prog.iep.p">Every student at SPARC has their own IEP — a working plan of therapy and academic goals, built with input from teachers, therapists and consulting physicians, and reviewed on a schedule set by the child's category (from monthly to every six months).</p>
+        </div>
+        <ul class="curric-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> <span data-i18n="prog.iep.l1">Set together with teachers, therapists and paediatric consultants</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> <span data-i18n="prog.iep.l2">Reviewed on a fixed schedule, with a written parent report</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> <span data-i18n="prog.iep.l3">Adjusted as your child grows and skills develop</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> <span data-i18n="prog.iep.l4">Designed with mainstream school readiness as the long-term goal</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="prog.parent.eyebrow">For families</span>
+        <h2 data-i18n="prog.parent.h2">The Expert Parent Program</h2>
+        <p data-i18n="prog.parent.p">Alongside classroom and therapy work, we run a dedicated training track that helps parents become confident, informed co-educators for their own child — because a child's biggest gains often happen at home, not just at school.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <h3 style="font-size:17px;" data-i18n="prog.parent.c1.h">Guided coaching</h3>
+          <p data-i18n="prog.parent.c1.p">Regular sessions where our special educators and therapists walk parents through the techniques used in school, so they carry over at home.</p>
+        </div>
+        <div class="card">
+          <h3 style="font-size:17px;" data-i18n="prog.parent.c2.h">Progress conversations</h3>
+          <p data-i18n="prog.parent.c2.p">Scheduled parent-evaluation reports and reviews, at a frequency matched to your child's category.</p>
+        </div>
+        <div class="card">
+          <h3 style="font-size:17px;" data-i18n="prog.parent.c3.h">A community of parents</h3>
+          <p data-i18n="prog.parent.c3.p">Space to learn from and support other parents walking the same road — because no family should do this in isolation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ================= TEAM ================= -->
+<section class="page" id="team">
+  <section class="section-tight">
+    <div class="wrap">
+      <span class="eyebrow" data-i18n="team.eyebrow">Our Team</span>
+      <h1 style="font-size:clamp(28px,3.6vw,42px);max-width:20ch;" data-i18n="team.h1">The people behind every child's plan.</h1>
+      <p class="lede" data-i18n="team.lede">SPARC is led day-to-day by an experienced principal and lead therapist, supported by a full academic and therapy staff — with senior paediatric physicians available whenever a child needs them.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="grid grid-2">
+        <div class="person">
+          <div class="avatar">GB</div>
+          <div>
+            <h4>Mr. Goutam Bhakta</h4>
+            <span class="role" data-i18n="team.gb.role">Principal</span>
+            <p data-i18n="team.gb.p">Leads the school's day-to-day academic and administrative operations, and oversees how each child's education plan is carried out across categories.</p>
+          </div>
+        </div>
+        <div class="person">
+          <div class="avatar">TB</div>
+          <div>
+            <h4>Mrs. Tumpa Banik</h4>
+            <span class="role" data-i18n="team.tb.role">Lead Therapist · Consultant Occupational Therapist</span>
+            <p data-i18n="team.tb.p">Heads the therapy team, setting each child's OT plan and coordinating closely with Speech &amp; Language Therapy and the special-education staff.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="team.staff.eyebrow">Teaching &amp; therapy staff</span>
+        <h2 data-i18n="team.staff.h2">A full classroom-to-clinic team</h2>
+      </div>
+      <div class="grid grid-4">
+        <div class="card"><h3 style="font-size:17px;" data-i18n="team.staff.c1.h">2 Pre-academic Teachers</h3><p data-i18n="team.staff.c1.p">Lead early classroom learning and school-readiness activities.</p></div>
+        <div class="card"><h3 style="font-size:17px;" data-i18n="team.staff.c2.h">1 Senior Special Educator</h3><p data-i18n="team.staff.c2.p">Guides the special-education team and complex-case planning.</p></div>
+        <div class="card"><h3 style="font-size:17px;" data-i18n="team.staff.c3.h">7 Special Educators</h3><p data-i18n="team.staff.c3.p">Work directly with children across all five fee categories.</p></div>
+        <div class="card"><h3 style="font-size:17px;" data-i18n="team.staff.c4.h">Therapy Team</h3><p data-i18n="team.staff.c4.p">Occupational and Speech &amp; Language therapists under Mrs. Banik.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="team.doc.eyebrow">Consulting physicians</span>
+        <h2 data-i18n="team.doc.h2">Medical support, on call when needed</h2>
+        <p data-i18n="team.doc.p">Beyond the on-site team, SPARC students are supported by senior physicians who step in whenever a child's care needs it.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card"><h3 style="font-size:17px;" data-i18n="team.doc.c1.h">2 Senior Paediatric Consultants</h3><p data-i18n="team.doc.c1.p">Available for medical review and guidance on complex cases.</p></div>
+        <div class="card"><h3 style="font-size:17px;" data-i18n="team.doc.c2.h">1 Paediatric Orthopaedic Surgeon</h3><p data-i18n="team.doc.c2.p">Supports children with related orthopaedic or mobility needs.</p></div>
+        <div class="card"><h3 style="font-size:17px;">Together for Tomorrow Ltd.</h3><p data-i18n="team.doc.c3.p">SPARC's parent organisation — twenty doctor-shareholders backing the school's clinical standards.</p></div>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ================= FEES ================= -->
+<section class="page" id="fees">
+  <section class="section-tight">
+    <div class="wrap">
+      <span class="eyebrow" data-i18n="fees.eyebrow">Fees &amp; Categories</span>
+      <h1 style="font-size:clamp(28px,3.6vw,42px);max-width:22ch;" data-i18n="fees.h1">Five categories, one standard of care.</h1>
+      <p class="lede" data-i18n="fees.lede">Placement into Category A–E is based on a family's economic background, and sets the fee and the level of extra one-to-one support. It never changes a child's right to basic education, therapy, safety and dignity — every category receives that in full.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="fee-table-wrap">
+        <table class="fees">
+          <thead>
+            <tr>
+              <th data-i18n="fees.t1.h1">Category</th>
+              <th data-i18n="fees.t1.h2">Service level</th>
+              <th data-i18n="fees.t1.h3">Teacher ratio</th>
+              <th data-i18n="fees.t1.h4">Annual + Admission + Monthly fee</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="cat-badge">A</span><span data-i18n="fees.catA">Category A</span></td><td data-i18n="fees.svcA">Premium service, full fee</td><td data-i18n="fees.ratio1">1 : 1 experienced teacher</td><td>৳40,000 + ৳5,000 + ৳6,000</td></tr>
+            <tr><td><span class="cat-badge">B</span><span data-i18n="fees.catB">Category B</span></td><td data-i18n="fees.svcB">Standard service, partial fee</td><td data-i18n="fees.ratio1">1 : 1 experienced teacher</td><td>৳30,000 + ৳4,000 + ৳5,000</td></tr>
+            <tr><td><span class="cat-badge">C</span><span data-i18n="fees.catC">Category C</span></td><td data-i18n="fees.svcC">Supported service, partial fee</td><td data-i18n="fees.ratio2">2 : 1 experienced teacher</td><td>৳20,000 + ৳3,000 + ৳5,000</td></tr>
+            <tr><td><span class="cat-badge">D</span><span data-i18n="fees.catD">Category D</span></td><td data-i18n="fees.svcD">Special assistance, partial fee</td><td data-i18n="fees.ratio35">3.5 : 1 experienced teacher</td><td>৳10,000 + ৳2,000 + ৳4,000</td></tr>
+            <tr><td><span class="cat-badge">E</span><span data-i18n="fees.catE">Category E</span></td><td data-i18n="fees.svcE">Partial fee</td><td data-i18n="fees.ratio56">5–6 : 1 experienced teacher</td><td>৳5,000 + ৳1,000 + ৳1,000</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note-box">
+        <p data-i18n="fees.note">Category is based on economic background only. Every student — in every category — receives the same basic right to education, therapy, safety and dignity. Figures above are annual fee + one-time admission fee + monthly fee, drawn from our published fee chart; please confirm current figures with the office, as they may be revised.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="fees.t2.eyebrow">Therapy &amp; evaluation, by category</span>
+        <h2 data-i18n="fees.t2.h2">What each category includes</h2>
+      </div>
+      <div class="fee-table-wrap">
+        <table class="fees">
+          <thead>
+            <tr>
+              <th data-i18n="fees.t1.h1">Category</th>
+              <th data-i18n="fees.t2.col1">Occupational Therapy</th>
+              <th data-i18n="fees.t2.col2">Speech &amp; Language Therapy</th>
+              <th data-i18n="fees.t2.col3">Academic program</th>
+              <th data-i18n="fees.t2.col4">IEP evaluation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="cat-badge">A</span>A</td><td data-i18n="fees.wk2">2 sessions / week</td><td data-i18n="fees.wk2">2 sessions / week</td><td data-i18n="fees.d5">5 days / week</td><td data-i18n="fees.m1">Every month</td></tr>
+            <tr><td><span class="cat-badge">B</span>B</td><td data-i18n="fees.wk2">2 sessions / week</td><td data-i18n="fees.wk2">2 sessions / week</td><td data-i18n="fees.d5">5 days / week</td><td data-i18n="fees.m2">Every 2 months</td></tr>
+            <tr><td><span class="cat-badge">C</span>C</td><td data-i18n="fees.wk2">2 sessions / week</td><td data-i18n="fees.wk1">1 session / week</td><td data-i18n="fees.d5">5 days / week</td><td data-i18n="fees.m4">Every 4 months</td></tr>
+            <tr><td><span class="cat-badge">D</span>D</td><td data-i18n="fees.wk1">1 session / week</td><td data-i18n="fees.wk1">1 session / week</td><td data-i18n="fees.d5">5 days / week</td><td data-i18n="fees.m4">Every 4 months</td></tr>
+            <tr><td><span class="cat-badge">E</span>E</td><td data-i18n="fees.sch">School-provided</td><td data-i18n="fees.sch">School-provided</td><td data-i18n="fees.sch">School-provided</td><td data-i18n="fees.m6">Every 6 months</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:16px;font-size:13.5px;color:var(--teal);opacity:.85;" data-i18n="fees.foot">Figures are summarised from our internal category chart for guidance — the admissions office can confirm the exact plan for your child.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap" style="text-align:center;">
+      <h2 data-i18n="fees.cta.h">Not sure which category applies to you?</h2>
+      <p style="margin:0 auto 22px;" data-i18n="fees.cta.p">Our admissions team will guide you through it during your first visit — no family is asked to work this out alone.</p>
+      <button class="btn btn-primary" data-nav="admissions" data-i18n="fees.cta.btn">Start the admission process</button>
+    </div>
+  </section>
+</section>
+
+<!-- ================= ADMISSIONS ================= -->
+<section class="page" id="admissions">
+  <section class="section-tight">
+    <div class="wrap">
+      <span class="eyebrow" data-i18n="adm.eyebrow">Admissions</span>
+      <h1 style="font-size:clamp(28px,3.6vw,42px);max-width:20ch;" data-i18n="adm.h1">How to join SPARC</h1>
+      <p class="lede" data-i18n="adm.lede">Admission runs year-round, with a short assessment visit to help us understand your child and recommend the right category and program.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <ol class="steps">
+        <li><div class="num"></div><div><h3 style="font-size:18px;" data-i18n="adm.s1.h">Call or visit the office</h3><p data-i18n="adm.s1.p">Speak with our admissions team by phone or in person to arrange a first visit.</p></div></li>
+        <li><div class="num"></div><div><h3 style="font-size:18px;" data-i18n="adm.s2.h">Assessment visit</h3><p data-i18n="adm.s2.p">Meet our principal, lead therapist and educators, who will spend time with your child to understand their needs.</p></div></li>
+        <li><div class="num"></div><div><h3 style="font-size:18px;" data-i18n="adm.s3.h">Category &amp; plan recommendation</h3><p data-i18n="adm.s3.p">We recommend a fee category and an initial therapy and academic plan, and answer every question you have.</p></div></li>
+        <li><div class="num"></div><div><h3 style="font-size:18px;" data-i18n="adm.s4.h">Enrolment</h3><p data-i18n="adm.s4.p">Complete admission paperwork and fee, and receive a settling-in schedule for your child's first weeks.</p></div></li>
+        <li><div class="num"></div><div><h3 style="font-size:18px;" data-i18n="adm.s5.h">First day &amp; IEP</h3><p data-i18n="adm.s5.p">Your child joins their class, and we begin building their Individualized Education Plan within the first weeks.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap">
+      <div class="grid grid-2">
+        <div class="card">
+          <h3 data-i18n="adm.bring.h">What to bring to your first visit</h3>
+          <p data-i18n="adm.bring.p">Your child's birth certificate/NID copy of guardian, any past medical or therapy records, recent photographs, and any documents relevant to your economic background if applying for Category B–E.</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="adm.ready.h">Ready to begin?</h3>
+          <p data-i18n="adm.ready.p">Call 01736-035196 / 01854-953131, or send an enquiry below and our admissions team will contact you.</p>
+          <button class="btn btn-primary" style="margin-top:12px;" data-nav="contact" data-i18n="adm.ready.btn">Send an enquiry</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ================= FUND RAISING ================= -->
+<section class="page" id="fundraising">
+  <section class="section-tight">
+    <div class="wrap">
+      <span class="eyebrow" data-i18n="give.eyebrow">Donation &amp; Sponsorship</span>
+      <h1 style="font-size:clamp(28px,3.6vw,42px);max-width:20ch;" data-i18n="give.h1">Your support can change a child's future.</h1>
+      <p class="lede" data-i18n="give.lede">SPARC's greatest strength will be the people who choose to stand with us. A donor might take full responsibility for one child's academic year, while someone else sustains a child's therapy and education with a small monthly gift.</p>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="give.ways.eyebrow">Five ways to give</span>
+        <h2 data-i18n="give.ways.h2">Choose the way that fits you</h2>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="icon-badge give-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 3v18M7 7h7a3 3 0 0 1 0 6H8a3 3 0 0 0 0 6h8"/></svg></div>
+          <h3 data-i18n="give.w1.h">Zakat Fund</h3>
+          <p data-i18n="give.w1.p">A separate Zakat Fund for those who wish to give Zakat in a Shariah-compliant way — supporting the education, therapy and related costs of eligible, financially disadvantaged students, per institutional policy.</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge give-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-6M2 7h20v5H2zM12 7V4M9 4h6"/></svg></div>
+          <h3 data-i18n="give.w2.h">One-time Donation</h3>
+          <p data-i18n="give.w2.p">Give any amount, once — to be used for learning materials, therapy, infrastructure or direct student support.</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge give-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/><path d="M8 16h8"/></svg></div>
+          <h3 data-i18n="give.w3.h">Monthly Regular Donation</h3>
+          <p data-i18n="give.w3.p">Give a fixed amount every month — ৳1,000 / ৳3,000 / ৳5,000 / ৳10,000, or whatever suits you — and become an ongoing partner in SPARC's work.</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge give-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 19V6a2 2 0 0 1 2-2h9l5 5v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M9 9h6M9 13h6M9 17h3"/></svg></div>
+          <h3 data-i18n="give.w4.h">Named Scholarship</h3>
+          <p data-i18n="give.w4.p">Start a scholarship in your own name, your parents' name, in memory of a loved one, or any name you choose — for example, "___ Memorial Scholarship" or "___ Family Scholarship".</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge give-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M17 20v-1a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v1"/><circle cx="10" cy="7" r="3.2"/><path d="M22 20v-1a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <h3 data-i18n="give.w5.h">Sponsor a Child</h3>
+          <p data-i18n="give.w5.p">Take full or partial responsibility for one, two or three children's designated education and therapy costs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="give.partner.eyebrow">Donor partnership</span>
+        <h2 data-i18n="give.partner.h2">How you can take part, as a donor</h2>
+      </div>
+      <div class="fee-table-wrap">
+        <table class="fees">
+          <thead>
+            <tr>
+              <th data-i18n="give.t.h1">Support type</th>
+              <th data-i18n="give.t.h2">What you can do</th>
+              <th data-i18n="give.t.h3">Suggested use</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td data-i18n="give.w1.h">Zakat Fund</td><td data-i18n="give.t.r1.b">Give Zakat funds</td><td data-i18n="give.t.r1.c">Education/therapy support for eligible students</td></tr>
+            <tr><td data-i18n="give.t.r2.a">Monthly Supporter</td><td data-i18n="give.t.r2.b">Give a fixed monthly donation</td><td data-i18n="give.t.r2.c">Ongoing education &amp; therapy costs</td></tr>
+            <tr><td data-i18n="give.t.r3.a">Student Sponsor</td><td data-i18n="give.t.r3.b">Take full/partial responsibility for 1 child</td><td data-i18n="give.t.r3.c">Education + designated therapy</td></tr>
+            <tr><td data-i18n="give.t.r4.a">Family/Group Sponsor</td><td data-i18n="give.t.r4.b">Take responsibility for 2–3 children</td><td data-i18n="give.t.r4.c">Continuous support for multiple students</td></tr>
+            <tr><td data-i18n="give.w4.h">Named Scholarship</td><td data-i18n="give.t.r5.b">In your own / parents' / a loved one's name</td><td data-i18n="give.t.r5.c">A scholarship for a set period</td></tr>
+            <tr><td data-i18n="give.t.r6.a">One-time Donor</td><td data-i18n="give.t.r6.b">Give a one-time donation</td><td data-i18n="give.t.r6.c">Learning materials / therapy / infrastructure / fund</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap">
+      <div class="grid grid-2">
+        <div class="bank-card">
+          <span class="eyebrow" data-i18n="give.bank.eyebrow">Bank transfer</span>
+          <h3 style="font-size:20px;margin-bottom:14px;" data-i18n="give.bank.h">Donate directly to TFT's account</h3>
+          <div class="bank-row"><span class="k" data-i18n="give.bank.bankname">Bank</span><span class="v">PRIME BANK PLC</span></div>
+          <div class="bank-row"><span class="k" data-i18n="give.bank.accno">Account number</span><span class="v">2138136024083 <button type="button" class="copy-btn" onclick="copyText('2138136024083', this)" data-i18n="give.bank.copy">Copy</button></span></div>
+          <div class="bank-row"><span class="k" data-i18n="give.bank.accname">Account name</span><span class="v">TOGETHER FOR TOMORROW LTD.</span></div>
+          <div class="bank-row"><span class="k" data-i18n="give.bank.branch">Branch</span><span class="v" data-i18n="give.bank.branchval">Asadgate Branch, Mohammadpur, Dhaka</span></div>
+          <p style="font-size:13.5px;margin:16px 0 0;color:var(--teal);opacity:.85;" data-i18n="give.bank.ref">Please mention "SPARC – Donation / Zakat / Scholarship" as the reference with your transfer.</p>
+          <p style="font-size:13px;margin:10px 0 0;color:var(--coral-deep);" data-i18n="give.bank.mobile">Mobile banking (bKash/Nagad) details will be added soon — please contact the office if you'd like to give that way in the meantime.</p>
+        </div>
+        <div>
+          <span class="eyebrow" data-i18n="give.trust.eyebrow">Transparency &amp; accountability</span>
+          <h2 style="font-size:24px;" data-i18n="give.trust.h2">How we handle every donation</h2>
+          <ul class="trans-list" style="margin-top:16px;">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> <span data-i18n="give.trust.l1">Use of each donation follows the donor's consent and the institution's policy.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> <span data-i18n="give.trust.l2">Separate accounts and records are kept for specific scholarships or student-support funds where needed.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> <span data-i18n="give.trust.l3">Donors receive a brief progress/usage report at agreed intervals.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> <span data-i18n="give.trust.l4">Zakat and general donations are accounted for and managed separately.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="give-cta">
+        <h2 data-i18n="give.cta.h">One decision from you can open the door to new possibility for a child.</h2>
+        <p data-i18n="give.cta.p">Sponsor · Donate · Volunteer · Partner — SPARC is built on the shared effort of families, teachers, therapists, physicians and the community.</p>
+        <button class="btn btn-primary" data-nav="contact" data-i18n="give.cta.btn">Contact us about giving</button>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ================= DOWNLOADS ================= -->
+<section class="page" id="downloads">
+  <section class="section-tight">
+    <div class="wrap">
+      <span class="eyebrow" data-i18n="dl.eyebrow">Downloads</span>
+      <h1 style="font-size:clamp(28px,3.6vw,42px);max-width:20ch;" data-i18n="dl.h1">Free resources for home</h1>
+      <p class="lede" data-i18n="dl.lede">Printable guides and templates prepared by our teaching and therapy team, to use alongside what your child learns at school.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="grid grid-3">
+        <div class="resource-card">
+          <span class="filetag" data-i18n="dl.tag1">PDF · 1 page</span>
+          <h3 style="font-size:18px;" data-i18n="dl.r1.h">Daily Visual Routine Schedule</h3>
+          <p style="font-size:14px;" data-i18n="dl.r1.p">A printable template to build a calm, predictable daily routine at home.</p>
+          <a class="btn btn-primary" id="dl-routine" download="Daily-Visual-Routine-Schedule.pdf" style="margin-top:auto;" data-i18n="dl.btn">Download PDF</a>
+        </div>
+        <div class="resource-card">
+          <span class="filetag" data-i18n="dl.tag1">PDF · 1 page</span>
+          <h3 style="font-size:18px;" data-i18n="dl.r2.h">Parent Guide: The First Day</h3>
+          <p style="font-size:14px;" data-i18n="dl.r2.p">Simple steps to help your child feel ready and settled on their first day.</p>
+          <a class="btn btn-primary" id="dl-firstday" download="First-Day-Parent-Guide.pdf" style="margin-top:auto;" data-i18n="dl.btn">Download PDF</a>
+        </div>
+        <div class="resource-card">
+          <span class="filetag" data-i18n="dl.tag2">Coming soon</span>
+          <h3 style="font-size:18px;" data-i18n="dl.r3.h">IEP Goal Tracker</h3>
+          <p style="font-size:14px;" data-i18n="dl.r3.p">A simple sheet for parents to follow along with their child's IEP goals at home.</p>
+          <button class="btn btn-outline" style="margin-top:auto;" data-i18n="dl.notify" onclick="showToast(t('dl.toast'))">Notify me</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ================= SHOP ================= -->
+<section class="page" id="shop">
+  <section class="section-tight">
+    <div class="wrap">
+      <span class="eyebrow" data-i18n="shop.eyebrow">Shop</span>
+      <h1 style="font-size:clamp(28px,3.6vw,42px);max-width:20ch;" data-i18n="shop.h1">Educational materials for home</h1>
+      <p class="lede" data-i18n="shop.lede">The same kinds of materials our therapists use in session, available for parents to continue practice at home. Tap Order to reserve an item — our team will confirm price, availability and delivery over WhatsApp or phone.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="grid grid-3">
+
+        <div class="product-card">
+          <div class="product-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="#234C43" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 4v16"/></svg></div>
+          <div class="product-body">
+            <h3 style="font-size:16.5px;" data-i18n="shop.p1.h">Visual Flashcard Set</h3>
+            <p data-i18n="shop.p1.p">60 laminated cards covering emotions, daily objects and simple actions.</p>
+            <span class="price">৳450</span>
+            <a class="btn btn-primary" href="https://wa.me/8801736035196?text=Hello%2C%20I%27d%20like%20to%20order%20the%20Visual%20Flashcard%20Set." target="_blank" rel="noopener" style="margin-top:auto;" data-i18n="shop.order">Order via WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="#234C43" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
+          <div class="product-body">
+            <h3 style="font-size:16.5px;" data-i18n="shop.p2.h">Home Sensory Kit</h3>
+            <p data-i18n="shop.p2.p">A therapist-selected set of textured and calming sensory tools for home use.</p>
+            <span class="price">৳1,200</span>
+            <a class="btn btn-primary" href="https://wa.me/8801736035196?text=Hello%2C%20I%27d%20like%20to%20order%20the%20Home%20Sensory%20Kit." target="_blank" rel="noopener" style="margin-top:auto;" data-i18n="shop.order">Order via WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="#234C43" stroke-width="1.6"><path d="M4 19V6a2 2 0 0 1 2-2h9l5 5v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M9 9h6M9 13h6M9 17h3"/></svg></div>
+          <div class="product-body">
+            <h3 style="font-size:16.5px;" data-i18n="shop.p3.h">Pre-Writing Workbook</h3>
+            <p data-i18n="shop.p3.p">Guided tracing and fine-motor pages, matched to our in-school curriculum.</p>
+            <span class="price">৳300</span>
+            <a class="btn btn-primary" href="https://wa.me/8801736035196?text=Hello%2C%20I%27d%20like%20to%20order%20the%20Pre-Writing%20Workbook." target="_blank" rel="noopener" style="margin-top:auto;" data-i18n="shop.order">Order via WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="#234C43" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></div>
+          <div class="product-body">
+            <h3 style="font-size:16.5px;" data-i18n="shop.p4.h">Daily Routine Picture Board</h3>
+            <p data-i18n="shop.p4.p">A reusable magnetic board with swappable routine cards for home.</p>
+            <span class="price">৳850</span>
+            <a class="btn btn-primary" href="https://wa.me/8801736035196?text=Hello%2C%20I%27d%20like%20to%20order%20the%20Daily%20Routine%20Picture%20Board." target="_blank" rel="noopener" style="margin-top:auto;" data-i18n="shop.order">Order via WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="#234C43" stroke-width="1.6"><path d="M12 3v3M12 18v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M3 12h3M18 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/><circle cx="12" cy="12" r="4"/></svg></div>
+          <div class="product-body">
+            <h3 style="font-size:16.5px;" data-i18n="shop.p5.h">Fine-Motor Tool Set</h3>
+            <p data-i18n="shop.p5.p">Tweezers, tongs and threading toys used in our OT sessions.</p>
+            <span class="price">৳650</span>
+            <a class="btn btn-primary" href="https://wa.me/8801736035196?text=Hello%2C%20I%27d%20like%20to%20order%20the%20Fine-Motor%20Tool%20Set." target="_blank" rel="noopener" style="margin-top:auto;" data-i18n="shop.order">Order via WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="#234C43" stroke-width="1.6"><path d="M8 10a4 4 0 0 1 8 0c0 3-2 5-4 6-2-1-4-3-4-6Z"/><path d="M12 16v3M9 21h6"/></svg></div>
+          <div class="product-body">
+            <h3 style="font-size:16.5px;" data-i18n="shop.p6.h">First Words Picture Book</h3>
+            <p data-i18n="shop.p6.p">A simple picture-and-word book used to support early speech goals.</p>
+            <span class="price">৳250</span>
+            <a class="btn btn-primary" href="https://wa.me/8801736035196?text=Hello%2C%20I%27d%20like%20to%20order%20the%20First%20Words%20Picture%20Book." target="_blank" rel="noopener" style="margin-top:auto;" data-i18n="shop.order">Order via WhatsApp</a>
+          </div>
+        </div>
+
+      </div>
+      <p style="margin-top:26px;font-size:13.5px;color:var(--teal);opacity:.85;" data-i18n="shop.foot">Prices are indicative and may change. Items can also be collected in person at the school office.</p>
+    </div>
+  </section>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="page" id="contact">
+  <section class="section-tight">
+    <div class="wrap">
+      <span class="eyebrow" data-i18n="contact.eyebrow">Contact</span>
+      <h1 style="font-size:clamp(28px,3.6vw,42px);max-width:20ch;" data-i18n="contact.h1">We'd love to hear from you</h1>
+      <p class="lede" data-i18n="contact.lede">Reach out with any question about admissions, categories, or the programs we run — our team replies during office hours.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="contact-grid">
+        <div>
+          <div class="contact-item">
+            <div class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#234C43" stroke-width="2"><path d="M12 21s-7-5.2-9.3-9.4A6 6 0 0 1 12 4a6 6 0 0 1 9.3 7.6C19 15.8 12 21 12 21Z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
+            <div><strong data-i18n="contact.lbl.address">Address</strong><p style="margin:2px 0 0;">9/3 Shaopara, Talbag (Muktir Mor, near Mukti Clinic), Savar, Dhaka-1343</p></div>
+          </div>
+          <div class="contact-item">
+            <div class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#234C43" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2Z"/></svg></div>
+            <div><strong data-i18n="contact.lbl.phone">Phone</strong><p style="margin:2px 0 0;">01736-035196 &nbsp;/&nbsp; 01854-953131</p></div>
+          </div>
+          <div class="contact-item">
+            <div class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#234C43" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/></svg></div>
+            <div><strong data-i18n="contact.lbl.hours">Office hours</strong><p style="margin:2px 0 0;"><span data-i18n="common.days">Sunday – Thursday</span>, <span data-i18n="common.hours">9:00 AM – 4:00 PM</span></p></div>
+          </div>
+          <div class="contact-item">
+            <div class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#234C43" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg></div>
+            <div><strong data-i18n="contact.lbl.follow">Follow us</strong><p style="margin:2px 0 0;"><a href="https://www.facebook.com/p/Shishuneer-Preschool-Autism-Research-Centre-SPARC-61585400366270/" target="_blank" rel="noopener" style="text-decoration:underline;">facebook.com/Shishuneer.SPARC</a></p></div>
+          </div>
+
+          <div class="map-frame">
+            <iframe src="https://www.google.com/maps?q=Muktir+Mor+Savar+Dhaka&output=embed" width="100%" height="100%" style="border:0;" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map to SPARC, Savar"></iframe>
+          </div>
+        </div>
+
+        <div>
+          <h3 style="margin-bottom:14px;" data-i18n="contact.form.h">Send an admission enquiry</h3>
+          <form class="inquiry" id="inquiryForm" onsubmit="handleFormSubmit(event)">
+            <input type="hidden" name="access_key" value="2c01a384-dfff-4d11-875c-8269ec63a0b1">
+            <input type="hidden" name="subject" value="New Admission Enquiry - Shishuneer SPARC">
+            <div>
+              <label for="pname" data-i18n="contact.form.l1">Parent / guardian name</label>
+              <input id="pname" name="parent_name" type="text" required>
+            </div>
+            <div>
+              <label for="cname" data-i18n="contact.form.l2">Child's name &amp; age</label>
+              <input id="cname" name="child_name_age" type="text" required>
+            </div>
+            <div>
+              <label for="pphone" data-i18n="contact.form.l3">Phone number</label>
+              <input id="pphone" name="phone" type="tel" required>
+            </div>
+            <div>
+              <label for="pcat" data-i18n="contact.form.l4">Interested category (if known)</label>
+              <select id="pcat" name="category">
+                <option value="Not sure yet" data-i18n="contact.form.optnone">Not sure yet</option>
+                <option value="Category A" data-i18n="fees.catA">Category A</option>
+                <option value="Category B" data-i18n="fees.catB">Category B</option>
+                <option value="Category C" data-i18n="fees.catC">Category C</option>
+                <option value="Category D" data-i18n="fees.catD">Category D</option>
+                <option value="Category E" data-i18n="fees.catE">Category E</option>
+              </select>
+            </div>
+            <div>
+              <label for="pmsg" data-i18n="contact.form.l5">Message</label>
+              <textarea id="pmsg" name="message" data-i18n-placeholder="contact.form.ph" placeholder="Tell us a little about your child..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" data-i18n="contact.form.btn">Send enquiry</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h5>Shishuneer SPARC</h5>
+      <p data-i18n="foot.about">A non-profit preschool and autism research center in Savar, founded by Together for Tomorrow Ltd.</p>
+    </div>
+    <div>
+      <h5 data-i18n="foot.explore">Explore</h5>
+      <ul>
+        <li><a href="#" data-nav="about" data-i18n="nav.about">About Us</a></li>
+        <li><a href="#" data-nav="programs" data-i18n="nav.programs">Programs</a></li>
+        <li><a href="#" data-nav="fees" data-i18n="nav.fees">Fees &amp; Categories</a></li>
+        <li><a href="#" data-nav="admissions" data-i18n="nav.admissions">Admissions</a></li>
+        <li><a href="#" data-nav="fundraising" data-i18n="nav.fundraising">Fund Raising</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5 data-i18n="foot.resources">Resources</h5>
+      <ul>
+        <li><a href="#" data-nav="downloads" data-i18n="nav.downloads">Downloads</a></li>
+        <li><a href="#" data-nav="shop" data-i18n="nav.shop">Shop</a></li>
+        <li><a href="#" data-nav="team" data-i18n="nav.team">Our Team</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5 data-i18n="nav.contact">Contact</h5>
+      <ul>
+        <li>9/3 Shaopara, Talbag, Savar, Dhaka-1343</li>
+        <li>01736-035196 / 01854-953131</li>
+        <li><a href="https://www.facebook.com/p/Shishuneer-Preschool-Autism-Research-Centre-SPARC-61585400366270/" target="_blank" rel="noopener" data-i18n="foot.fb">Facebook Page</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom"><div class="wrap"><span data-i18n="foot.copy">© 2026 Shishuneer Preschool &amp; Autism Research Center · A project of Together for Tomorrow Ltd.</span></div></div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+  // ==================== Translations ====================
+  const translations = {
+    en: {
+      "dl.toast": "This resource is on the way — check back soon.",
+      "contact.toast": "Thank you — we've received your enquiry and will call you soon.",
+      "give.bank.copied": "Account number copied."
+    },
+    bn: {
+      "topbar.tag": "শিশুনীড় স্পেশাল স্কুল অ্যান্ড অটিজম রিসার্চ সেন্টার · টুগেদার ফর টুমরো লিমিটেড-এর একটি অলাভজনক প্রকল্প",
+      "topbar.fb": "ফেসবুক",
+      "nav.home": "হোম", "nav.about": "আমাদের সম্পর্কে", "nav.programs": "প্রোগ্রামসমূহ",
+      "nav.team": "আমাদের টিম", "nav.fees": "ফি ও ক্যাটাগরি", "nav.admissions": "ভর্তি তথ্য",
+      "nav.downloads": "ডাউনলোড", "nav.shop": "শপ", "nav.contact": "যোগাযোগ", "nav.fundraising": "অনুদান",
+      "cta.contact": "যোগাযোগ করুন", "cta.apply": "ভর্তি হোন",
+      "common.days": "রবিবার – বৃহস্পতিবার", "common.hours": "সকাল ৯টা – বিকাল ৪টা",
+
+      "home.hero.h1": "সাভারের প্রতিটি অটিজম শিশুর জন্য যত্নশীল ও দক্ষ সূচনা।",
+      "home.hero.p": "শিশুনীড় প্রি-স্কুল অ্যান্ড অটিজম রিসার্চ সেন্টার (SPARC)-এ প্রি-স্কুল শিক্ষার সাথে থেরাপি ও পরিবার-সহায়তা একসাথে যুক্ত করা হয়েছে — যা বছরের পর বছর অটিজম শিশুদের সাথে কাজ করা চিকিৎসকদের হাতে গড়া, যাতে কোনো পরিবারকে এই পথ একা পাড়ি দিতে না হয়।",
+      "home.hero.cta1": "ভর্তি প্রক্রিয়া শুরু করুন", "home.hero.cta2": "প্রোগ্রামসমূহ দেখুন",
+      "home.hero.stat1": "সাভারে প্রতিষ্ঠিত", "home.hero.stat2": "ফি ক্যাটাগরি, A–E",
+      "home.hero.stat3": "শিক্ষক ও থেরাপিস্ট কর্মরত", "home.hero.stat4": "তলা + ছাদ ও খেলার জায়গা",
+
+      "home.why.eyebrow": "কেন পরিবারগুলো SPARC বেছে নেয়",
+      "home.why.h2": "পরিবারের সামর্থ্য যাই হোক, যত্ন সমান।",
+      "home.why.p": "প্রতিটি ক্যাটাগরির প্রতিটি শিক্ষার্থী একই মানের মৌলিক থেরাপি, শিক্ষা, নিরাপত্তা ও সম্মান পায়। ক্যাটাগরির পার্থক্য শুধু অতিরিক্ত এক-এক সহায়তার মাত্রায় — যত্নের মানে নয়।",
+      "home.why.c1.h": "চিকিৎসকদের দ্বারা প্রতিষ্ঠিত",
+      "home.why.c1.p": "টুগেদার ফর টুমরো লিমিটেড-এর একদল চিকিৎসক-শেয়ারহোল্ডার এটি গড়ে তুলেছেন, যারা বছরের পর বছর অটিজম শিশুদের চিকিৎসা ও সহায়তা দিয়ে আসছেন — এই ক্লিনিক্যাল অভিজ্ঞতাই আমাদের প্রতিটি কাজের ভিত্তি।",
+      "home.why.c2.h": "নিজস্ব কারিকুলাম",
+      "home.why.c2.p": "আমাদের নিজস্ব প্রি-একাডেমিক কারিকুলাম শিশুদের মূলধারার স্কুলে আত্মবিশ্বাসের সাথে মানিয়ে নেওয়ার জন্য প্রস্তুত করে তোলে।",
+      "home.why.c3.h": "পরিবারও যুক্ত থাকে",
+      "home.why.c3.p": "একটি বিশেষ অভিভাবক-প্রশিক্ষণ কার্যক্রম অভিভাবকদের আত্মবিশ্বাসী, দক্ষ সহ-শিক্ষকে পরিণত করে — কারণ শিশুর অগ্রগতি স্কুল ছুটির পরও চলতে থাকে।",
+
+      "home.building.eyebrow": "আমাদের ভবন",
+      "home.building.h2": "শুধু পড়াশোনার জন্য নয়, বেড়ে ওঠার জন্য গড়া একটি ঘর।",
+      "home.building.p": "সাভারে আমাদের দোতলা ভবনটি সম্পূর্ণ এই উদ্দেশ্যেই তৈরি — উজ্জ্বল থেরাপি ও শ্রেণিকক্ষ, শান্ত হওয়া ও সেন্সরি খেলার জন্য একটি ছাদ এলাকা, এবং খোলা পরিবেশে খেলাধুলার জন্য ভবনের পাশেই একটি ছোট্ট খেলার মাঠ।",
+
+      "home.contact.eyebrow": "যোগাযোগ করুন",
+      "home.contact.h2": "একটি পরিবারের সাথে কথা বলতে আমরা সবসময় আনন্দিত।",
+      "home.contact.p": "কল করুন, সরাসরি আসুন, অথবা ভর্তি সংক্রান্ত জিজ্ঞাসা পাঠান — আপনার সন্তানের জন্য সঠিক ক্যাটাগরি ও প্রোগ্রাম বেছে নিতে আমাদের টিম আপনাকে সাহায্য করবে।",
+      "home.contact.c1.h": "অফিসে কল করুন", "home.contact.c2.h": "সরাসরি আসুন", "home.contact.c3.h": "অফিস সময়",
+
+      "about.eyebrow": "SPARC সম্পর্কে",
+      "about.h1": "চিকিৎসকদের দ্বারা শুরু, যারা বছরের পর বছর অটিজম শিশুদের সাথে কাজ করেছেন।",
+      "about.lede": "শিশুনীড় প্রি-স্কুল অ্যান্ড অটিজম রিসার্চ সেন্টার ২২ ফেব্রুয়ারি ২০২৬ তারিখে সাভারে প্রতিষ্ঠিত হয়, যা বিশজন চিকিৎসক-শেয়ারহোল্ডার নিয়ে গঠিত টুগেদার ফর টুমরো লিমিটেড (TFT)-এর একটি অলাভজনক প্রকল্প। TFT-এর প্রতিষ্ঠাতা চিকিৎসকদের অনেকেই SPARC শুরু করার আগে বছরের পর বছর অটিজম শিশুদের নিয়ে কাজ করেছেন, আর সেই ক্লিনিক্যাল অভিজ্ঞতাই স্কুলের পরিচালনা, ফি কাঠামো ও জনবল নির্ধারণ করে।",
+      "about.mission.eyebrow": "আমাদের লক্ষ্য", "about.mission.h": "সমান মর্যাদা, সামর্থ্য অনুযায়ী খরচ।",
+      "about.mission.p": "আমরা বিশ্বাস করি একটি শিশুর ভালো থেরাপি ও শিক্ষা পাওয়ার অধিকার পরিবারের আয়ের উপর নির্ভর করা উচিত নয়। SPARC-এর পাঁচ-ক্যাটাগরি ফি কাঠামো পরিবারকে তাদের সামর্থ্য অনুযায়ী ফি দেওয়ার সুযোগ দেয়, আর প্রতিটি ক্যাটাগরির প্রতিটি শিশু একই মানের শিক্ষা, থেরাপি, নিরাপত্তা ও সম্মান পায়।",
+      "about.approach.eyebrow": "আমাদের পদ্ধতি", "about.approach.h": "মূলধারার স্কুলের সাথে সেতুবন্ধন।",
+      "about.approach.p": "SPARC তার নিজস্ব প্রি-একাডেমিক কারিকুলাম অনুসরণ করে, যা বিশেষভাবে তৈরি হয়েছে যাতে অটিজম শিশুরা পরবর্তীতে মূলধারার স্কুলের শিক্ষার্থীদের সাথে আত্মবিশ্বাসের সাথে মানিয়ে নেওয়ার মতো একাডেমিক, সামাজিক ও স্ব-নির্ভর দক্ষতা অর্জন করতে পারে।",
+      "about.home.eyebrow": "সাভারে আমাদের ঠিকানা", "about.home.h2": "শেখার জায়গা, আর নিঃশ্বাস ফেলার জায়গা।",
+      "about.home.p": "আমাদের নিবেদিত দোতলা স্কুল ভবনটি এই কাজের জন্যই বিশেষভাবে নির্মিত। শ্রেণিকক্ষ ও থেরাপি কক্ষের পাশাপাশি একটি ছাদ এলাকা আছে যা শান্ত হওয়া ও সেন্সরি কার্যক্রমের জন্য ব্যবহৃত হয়, এবং ভবনের পাশে একটি ছোট্ট খেলার মাঠ শিশুদের সেশনের ফাঁকে দৌড়ানো, ওঠা-নামা ও খেলার সুযোগ দেয়।",
+      "about.people.eyebrow": "আমাদের জনবল", "about.people.h2": "প্রতিটি শিশুর পেছনে থাকে একটি পূর্ণাঙ্গ টিম।",
+      "about.people.c1": "প্রি-একাডেমিক শিক্ষক",
+      "about.people.c2": "সিনিয়র স্পেশাল এডুকেটর ও স্পেশাল এডুকেটরগণ",
+      "about.people.c3": "সিনিয়র শিশুরোগ বিশেষজ্ঞ, প্রয়োজনে উপলব্ধ",
+      "about.people.c4": "শিশু অর্থোপেডিক সার্জন, প্রয়োজনে উপলব্ধ",
+      "about.people.cta": "নেতৃত্বদানকারী টিমের সাথে পরিচিত হোন",
+
+      "prog.eyebrow": "প্রোগ্রাম ও কারিকুলাম",
+      "prog.h1": "থেরাপি, শিক্ষা ও পারিবারিক সহায়তা — একসাথে একটি পরিকল্পনায়।",
+      "prog.lede": "প্রতিটি শিশুর দিনে আমাদের নিজস্ব প্রি-একাডেমিক কারিকুলামের সাথে থেরাপি সেশন ও নিয়মিত পর্যালোচনা যুক্ত থাকে — যা নির্দিষ্ট সময়সূচির বদলে সেই শিশুকে কেন্দ্র করে তৈরি একটি স্বতন্ত্র শিক্ষা পরিকল্পনা (IEP) অনুযায়ী পরিচালিত হয়।",
+      "prog.c1.h": "প্রি-একাডেমিক কারিকুলাম",
+      "prog.c1.p": "প্রি-রিডিং, প্রি-রাইটিং, সংখ্যা-জ্ঞান ও স্ব-নির্ভর দক্ষতার একটি নিজস্ব ধারাবাহিক কারিকুলাম, যা প্রতিটি শিশুর গতির সাথে খাপ খাইয়ে সপ্তাহে পাঁচ দিন দৈনিক একাডেমিক সেশনের সাথে যুক্ত।",
+      "prog.c2.h": "অকুপেশনাল থেরাপি (OT)",
+      "prog.c2.p": "আমাদের প্রধান থেরাপিস্টের নেতৃত্বে এক-এক ও ছোট দলে OT সেশন, যা মোটর, সেন্সরি ও দৈনন্দিন জীবনের দক্ষতা গড়ে তোলে — সেশনের সংখ্যা শিশুর ক্যাটাগরি ও IEP অনুযায়ী নির্ধারিত হয়।",
+      "prog.c3.h": "স্পিচ অ্যান্ড ল্যাঙ্গুয়েজ থেরাপি (SLT)",
+      "prog.c3.p": "যোগাযোগ দক্ষতা গড়ে তুলতে নিয়মিত SLT সেশন — মৌখিক, ইঙ্গিতভিত্তিক বা সহায়ক — যা শিশুর বর্তমান পর্যায়ের প্রয়োজন অনুযায়ী নির্ধারিত।",
+      "prog.iep.eyebrow": "আমরা কীভাবে প্রতিটি শিশুর পরিকল্পনা করি",
+      "prog.iep.h2": "স্বতন্ত্র শিক্ষা পরিকল্পনা (IEP)",
+      "prog.iep.p": "SPARC-এর প্রতিটি শিক্ষার্থীর নিজস্ব IEP থাকে — শিক্ষক, থেরাপিস্ট ও পরামর্শক চিকিৎসকদের মতামত নিয়ে তৈরি থেরাপি ও একাডেমিক লক্ষ্যের একটি কার্যকরী পরিকল্পনা, যা শিশুর ক্যাটাগরি অনুযায়ী নির্ধারিত সময়সূচিতে (মাসিক থেকে ছয় মাস অন্তর) পর্যালোচনা করা হয়।",
+      "prog.iep.l1": "শিক্ষক, থেরাপিস্ট ও শিশুরোগ বিশেষজ্ঞদের সাথে মিলে তৈরি",
+      "prog.iep.l2": "নির্ধারিত সময়সূচিতে পর্যালোচনা, সাথে লিখিত অভিভাবক প্রতিবেদন",
+      "prog.iep.l3": "শিশুর বেড়ে ওঠা ও দক্ষতা বৃদ্ধির সাথে সাথে পরিবর্তনযোগ্য",
+      "prog.iep.l4": "মূলধারার স্কুলের জন্য প্রস্তুতিকে দীর্ঘমেয়াদী লক্ষ্য ধরে তৈরি",
+      "prog.parent.eyebrow": "পরিবারদের জন্য", "prog.parent.h2": "দক্ষ অভিভাবক প্রোগ্রাম",
+      "prog.parent.p": "শ্রেণিকক্ষ ও থেরাপির পাশাপাশি, আমরা একটি বিশেষ প্রশিক্ষণ কার্যক্রম পরিচালনা করি যা অভিভাবকদের নিজ সন্তানের আত্মবিশ্বাসী, জ্ঞাত সহ-শিক্ষক হয়ে উঠতে সাহায্য করে — কারণ শিশুর সবচেয়ে বড় অগ্রগতি প্রায়ই স্কুলের পাশাপাশি বাড়িতেই ঘটে।",
+      "prog.parent.c1.h": "নির্দেশিত কোচিং",
+      "prog.parent.c1.p": "নিয়মিত সেশনে আমাদের স্পেশাল এডুকেটর ও থেরাপিস্টরা স্কুলে ব্যবহৃত কৌশলগুলো অভিভাবকদের শেখান, যাতে তা বাড়িতেও চালিয়ে যাওয়া যায়।",
+      "prog.parent.c2.h": "অগ্রগতি নিয়ে আলোচনা",
+      "prog.parent.c2.p": "শিশুর ক্যাটাগরি অনুযায়ী নির্ধারিত সময়ে অভিভাবক-মূল্যায়ন প্রতিবেদন ও পর্যালোচনা।",
+      "prog.parent.c3.h": "অভিভাবকদের একটি কমিউনিটি",
+      "prog.parent.c3.p": "একই পথে হাঁটা অন্যান্য অভিভাবকদের কাছ থেকে শেখা ও তাদের সহায়তা করার সুযোগ — কারণ কোনো পরিবারকেই এই পথ একা পাড়ি দিতে হবে না।",
+
+      "team.eyebrow": "আমাদের টিম", "team.h1": "প্রতিটি শিশুর পরিকল্পনার পেছনের মানুষগুলো।",
+      "team.lede": "SPARC-এর দৈনন্দিন কার্যক্রম পরিচালনা করেন একজন অভিজ্ঞ অধ্যক্ষ ও প্রধান থেরাপিস্ট, যাদের সহায়তা করে একটি পূর্ণাঙ্গ একাডেমিক ও থেরাপি স্টাফ দল — এবং প্রয়োজনে সিনিয়র শিশুরোগ বিশেষজ্ঞরাও পাশে থাকেন।",
+      "team.gb.role": "অধ্যক্ষ",
+      "team.gb.p": "স্কুলের দৈনন্দিন একাডেমিক ও প্রশাসনিক কার্যক্রম পরিচালনা করেন এবং প্রতিটি ক্যাটাগরিতে শিশুদের শিক্ষা পরিকল্পনা বাস্তবায়ন তদারকি করেন।",
+      "team.tb.role": "প্রধান থেরাপিস্ট · কনসালট্যান্ট অকুপেশনাল থেরাপিস্ট",
+      "team.tb.p": "থেরাপি টিমের নেতৃত্ব দেন, প্রতিটি শিশুর OT পরিকল্পনা তৈরি করেন এবং স্পিচ অ্যান্ড ল্যাঙ্গুয়েজ থেরাপি ও স্পেশাল এডুকেশন স্টাফের সাথে ঘনিষ্ঠভাবে সমন্বয় করেন।",
+      "team.staff.eyebrow": "শিক্ষক ও থেরাপি স্টাফ", "team.staff.h2": "শ্রেণিকক্ষ থেকে ক্লিনিক পর্যন্ত পূর্ণাঙ্গ টিম",
+      "team.staff.c1.h": "২ জন প্রি-একাডেমিক শিক্ষক", "team.staff.c1.p": "প্রাথমিক শ্রেণিকক্ষ শিক্ষা ও স্কুল-প্রস্তুতিমূলক কার্যক্রম পরিচালনা করেন।",
+      "team.staff.c2.h": "১ জন সিনিয়র স্পেশাল এডুকেটর", "team.staff.c2.p": "স্পেশাল এডুকেশন টিম ও জটিল কেস পরিকল্পনায় দিকনির্দেশনা দেন।",
+      "team.staff.c3.h": "৭ জন স্পেশাল এডুকেটর", "team.staff.c3.p": "পাঁচটি ফি ক্যাটাগরির সব শিশুদের সাথে সরাসরি কাজ করেন।",
+      "team.staff.c4.h": "থেরাপি টিম", "team.staff.c4.p": "মিসেস বনিকের অধীনে অকুপেশনাল ও স্পিচ অ্যান্ড ল্যাঙ্গুয়েজ থেরাপিস্টগণ।",
+      "team.doc.eyebrow": "পরামর্শক চিকিৎসক", "team.doc.h2": "প্রয়োজনে চিকিৎসা সহায়তা",
+      "team.doc.p": "সরাসরি উপস্থিত টিমের বাইরেও, SPARC-এর শিক্ষার্থীরা সিনিয়র চিকিৎসকদের সহায়তা পায়, যারা প্রয়োজনে এগিয়ে আসেন।",
+      "team.doc.c1.h": "২ জন সিনিয়র শিশুরোগ বিশেষজ্ঞ", "team.doc.c1.p": "জটিল কেসের চিকিৎসা পর্যালোচনা ও পরামর্শের জন্য উপলব্ধ।",
+      "team.doc.c2.h": "১ জন শিশু অর্থোপেডিক সার্জন", "team.doc.c2.p": "অর্থোপেডিক বা চলাফেরা সংক্রান্ত প্রয়োজনে শিশুদের সহায়তা করেন।",
+      "team.doc.c3.p": "SPARC-এর মূল প্রতিষ্ঠান — বিশজন চিকিৎসক-শেয়ারহোল্ডার স্কুলের ক্লিনিক্যাল মান নিশ্চিত করেন।",
+
+      "fees.eyebrow": "ফি ও ক্যাটাগরি", "fees.h1": "পাঁচটি ক্যাটাগরি, যত্নের মান একই।",
+      "fees.lede": "A–E ক্যাটাগরিতে অন্তর্ভুক্তি নির্ধারিত হয় পরিবারের আর্থিক অবস্থার ভিত্তিতে, যা ফি ও অতিরিক্ত এক-এক সহায়তার মাত্রা ঠিক করে। এটি কখনোই শিশুর মৌলিক শিক্ষা, থেরাপি, নিরাপত্তা ও সম্মানের অধিকার পরিবর্তন করে না — প্রতিটি ক্যাটাগরিই তা পূর্ণভাবে পায়।",
+      "fees.t1.h1": "ক্যাটাগরি", "fees.t1.h2": "সেবার ধরন", "fees.t1.h3": "শিক্ষক অনুপাত", "fees.t1.h4": "বাৎসরিক + ভর্তি + মাসিক ফি",
+      "fees.catA": "ক্যাটাগরি A", "fees.catB": "ক্যাটাগরি B", "fees.catC": "ক্যাটাগরি C", "fees.catD": "ক্যাটাগরি D", "fees.catE": "ক্যাটাগরি E",
+      "fees.svcA": "প্রিমিয়াম সেবা, পূর্ণ ফি", "fees.svcB": "স্ট্যান্ডার্ড সেবা, আংশিক ফি",
+      "fees.svcC": "সহায়তাপ্রাপ্ত সেবা, আংশিক ফি", "fees.svcD": "বিশেষ সহায়তা, আংশিক ফি", "fees.svcE": "আংশিক ফি",
+      "fees.ratio1": "১ : ১ অভিজ্ঞ শিক্ষক", "fees.ratio2": "২ : ১ অভিজ্ঞ শিক্ষক",
+      "fees.ratio35": "৩.৫ : ১ অভিজ্ঞ শিক্ষক", "fees.ratio56": "৫–৬ : ১ অভিজ্ঞ শিক্ষক",
+      "fees.note": "ক্যাটাগরি শুধুমাত্র পরিবারের আর্থিক অবস্থার ভিত্তিতে নির্ধারিত হয়। প্রতিটি ক্যাটাগরির প্রতিটি শিক্ষার্থী শিক্ষা, থেরাপি, নিরাপত্তা ও সম্মানের একই মৌলিক অধিকার পায়। উপরের অঙ্কগুলো বাৎসরিক ফি + এককালীন ভর্তি ফি + মাসিক ফি, যা আমাদের প্রকাশিত ফি চার্ট থেকে নেওয়া; হালনাগাদ তথ্যের জন্য অনুগ্রহ করে অফিসে যোগাযোগ করুন, কারণ এগুলো পরিবর্তিত হতে পারে।",
+      "fees.t2.eyebrow": "ক্যাটাগরি অনুযায়ী থেরাপি ও মূল্যায়ন", "fees.t2.h2": "প্রতিটি ক্যাটাগরিতে যা যা অন্তর্ভুক্ত",
+      "fees.t2.col1": "অকুপেশনাল থেরাপি", "fees.t2.col2": "স্পিচ অ্যান্ড ল্যাঙ্গুয়েজ থেরাপি",
+      "fees.t2.col3": "একাডেমিক প্রোগ্রাম", "fees.t2.col4": "IEP মূল্যায়ন",
+      "fees.wk2": "সপ্তাহে ২টি সেশন", "fees.wk1": "সপ্তাহে ১টি সেশন", "fees.d5": "সপ্তাহে ৫ দিন", "fees.sch": "স্কুল প্রদত্ত",
+      "fees.m1": "প্রতি মাসে", "fees.m2": "প্রতি ২ মাসে", "fees.m4": "প্রতি ৪ মাসে", "fees.m6": "প্রতি ৬ মাসে",
+      "fees.foot": "তথ্যগুলো আমাদের অভ্যন্তরীণ ক্যাটাগরি চার্ট থেকে সংক্ষিপ্তভাবে দেওয়া হয়েছে — আপনার সন্তানের সঠিক পরিকল্পনা ভর্তি অফিস নিশ্চিত করবে।",
+      "fees.cta.h": "কোন ক্যাটাগরি আপনার জন্য প্রযোজ্য বুঝতে পারছেন না?",
+      "fees.cta.p": "আপনার প্রথম সাক্ষাতেই আমাদের ভর্তি টিম আপনাকে সঠিক পথ দেখাবে — কোনো পরিবারকে এটা একা বের করতে হবে না।",
+      "fees.cta.btn": "ভর্তি প্রক্রিয়া শুরু করুন",
+
+      "adm.eyebrow": "ভর্তি তথ্য", "adm.h1": "SPARC-এ যেভাবে ভর্তি হবেন",
+      "adm.lede": "ভর্তি প্রক্রিয়া সারা বছর চলে, একটি সংক্ষিপ্ত মূল্যায়ন সাক্ষাতের মাধ্যমে যা আমাদের আপনার সন্তানকে বুঝতে এবং সঠিক ক্যাটাগরি ও প্রোগ্রাম সুপারিশ করতে সাহায্য করে।",
+      "adm.s1.h": "অফিসে কল করুন বা সরাসরি আসুন", "adm.s1.p": "প্রথম সাক্ষাতের ব্যবস্থা করতে ফোনে বা সরাসরি আমাদের ভর্তি টিমের সাথে কথা বলুন।",
+      "adm.s2.h": "মূল্যায়ন সাক্ষাৎ", "adm.s2.p": "আমাদের অধ্যক্ষ, প্রধান থেরাপিস্ট ও শিক্ষকদের সাথে দেখা করুন, যারা আপনার সন্তানের প্রয়োজন বুঝতে সময় দেবেন।",
+      "adm.s3.h": "ক্যাটাগরি ও পরিকল্পনা সুপারিশ", "adm.s3.p": "আমরা একটি ফি ক্যাটাগরি এবং প্রাথমিক থেরাপি ও একাডেমিক পরিকল্পনা সুপারিশ করি, এবং আপনার সব প্রশ্নের উত্তর দিই।",
+      "adm.s4.h": "নাম নিবন্ধন", "adm.s4.p": "ভর্তির কাগজপত্র ও ফি সম্পন্ন করুন, এবং আপনার সন্তানের প্রথম সপ্তাহগুলোর জন্য একটি মানিয়ে নেওয়ার সময়সূচি পান।",
+      "adm.s5.h": "প্রথম দিন ও IEP", "adm.s5.p": "আপনার সন্তান তার শ্রেণিতে যোগ দেয়, এবং আমরা প্রথম কয়েক সপ্তাহের মধ্যে তার স্বতন্ত্র শিক্ষা পরিকল্পনা (IEP) তৈরি শুরু করি।",
+      "adm.bring.h": "প্রথম সাক্ষাতে যা সাথে আনবেন",
+      "adm.bring.p": "আপনার সন্তানের জন্ম নিবন্ধন সনদ/অভিভাবকের NID কপি, পূর্ববর্তী কোনো চিকিৎসা বা থেরাপি রেকর্ড, সাম্প্রতিক ছবি, এবং B–E ক্যাটাগরির জন্য আবেদন করলে আর্থিক অবস্থা সংক্রান্ত প্রাসঙ্গিক কাগজপত্র।",
+      "adm.ready.h": "শুরু করতে প্রস্তুত?",
+      "adm.ready.p": "কল করুন 01736-035196 / 01854-953131, অথবা নিচে জিজ্ঞাসা পাঠান, আমাদের ভর্তি টিম আপনার সাথে যোগাযোগ করবে।",
+      "adm.ready.btn": "জিজ্ঞাসা পাঠান",
+
+      "give.eyebrow": "অনুদান ও পৃষ্ঠপোষকতা",
+      "give.h1": "আপনার সহায়তায় বদলে যেতে পারে একটি শিশুর ভবিষ্যৎ।",
+      "give.lede": "SPARC-এর সবচেয়ে বড় শক্তি হবে সমাজের মানুষের অংশগ্রহণ। একজন দাতা হয়তো একটি শিশুর পুরো শিক্ষাবর্ষের দায়িত্ব নিতে পারেন, আবার কেউ মাসিক ছোট একটি অনুদান দিয়েও একটি শিশুর থেরাপি বা শিক্ষার ধারাবাহিকতা বজায় রাখতে সাহায্য করতে পারেন।",
+      "give.ways.eyebrow": "দান করার পাঁচটি উপায়", "give.ways.h2": "আপনার জন্য উপযুক্ত উপায়টি বেছে নিন",
+      "give.w1.h": "যাকাত ফান্ড",
+      "give.w1.p": "যারা শরিয়াহসম্মতভাবে যাকাতের অর্থ প্রদান করতে চান, তাদের জন্য পৃথক 'Zakat Fund' রাখা হয়েছে। এই তহবিল যোগ্য ও আর্থিকভাবে অসচ্ছল শিক্ষার্থীদের শিক্ষা, থেরাপি ও সংশ্লিষ্ট ব্যয়ের সহায়তায় ব্যবহৃত হবে—প্রতিষ্ঠানের নীতিমালা অনুসরণ করে।",
+      "give.w2.h": "এককালীন অনুদান",
+      "give.w2.p": "আপনার সামর্থ্য অনুযায়ী একবারের জন্য যেকোনো পরিমাণ অনুদান দিতে পারেন। এই অর্থ শিক্ষা উপকরণ, থেরাপি, অবকাঠামো বা শিক্ষার্থী সহায়তায় ব্যবহার করা যেতে পারে।",
+      "give.w3.h": "মাসিক নিয়মিত অনুদান",
+      "give.w3.p": "প্রতি মাসে একটি নির্দিষ্ট অঙ্ক—যেমন ১,০০০ / ৩,০০০ / ৫,০০০ / ১০,০০০ টাকা বা আপনার সামর্থ্য অনুযায়ী—নিয়মিতভাবে প্রদান করে SPARC-এর চলমান কার্যক্রমে অংশীদার হতে পারেন।",
+      "give.w4.h": "নামযুক্ত Scholarship",
+      "give.w4.p": "আপনি নিজের নামে, বাবা-মায়ের নামে, প্রিয়জনের স্মরণে অথবা আপনার পছন্দের একটি নামে Scholarship Fund চালু করতে পারেন। উদাহরণ: \"___ Memorial Scholarship\" / \"___ Family Scholarship\"।",
+      "give.w5.h": "একটি শিশুর দায়িত্ব নিন",
+      "give.w5.p": "আপনি চাইলে ১ জন, ২ জন বা ৩ জন শিশুর নির্ধারিত শিক্ষা ও থেরাপি ব্যয়ের পূর্ণ বা আংশিক দায়িত্ব নিতে পারেন।",
+      "give.partner.eyebrow": "দাতা অংশীদারিত্ব", "give.partner.h2": "দাতা হিসেবে আপনি কীভাবে অংশ নেবেন",
+      "give.t.h1": "সহায়তার ধরন", "give.t.h2": "আপনি কী করতে পারেন", "give.t.h3": "প্রস্তাবিত ব্যবহার",
+      "give.t.r1.b": "যাকাতের অর্থ প্রদান", "give.t.r1.c": "যোগ্য শিক্ষার্থীর শিক্ষা/থেরাপি সহায়তা",
+      "give.t.r2.a": "Monthly Supporter", "give.t.r2.b": "মাসিক নির্দিষ্ট অনুদান", "give.t.r2.c": "চলমান শিক্ষা ও থেরাপি ব্যয়",
+      "give.t.r3.a": "Student Sponsor", "give.t.r3.b": "১ জন শিশুর আংশিক/পূর্ণ দায়িত্ব", "give.t.r3.c": "শিক্ষা + নির্ধারিত থেরাপি",
+      "give.t.r4.a": "Family/Group Sponsor", "give.t.r4.b": "২–৩ জন শিশুর দায়িত্ব", "give.t.r4.c": "একাধিক শিক্ষার্থীর ধারাবাহিক সহায়তা",
+      "give.t.r5.b": "নিজ/বাবা-মা/প্রিয়জনের নামে", "give.t.r5.c": "নির্দিষ্ট সময়ের শিক্ষাবৃত্তি",
+      "give.t.r6.a": "One-time Donor", "give.t.r6.b": "এককালীন অনুদান", "give.t.r6.c": "শিক্ষা উপকরণ/থেরাপি/অবকাঠামো/ফান্ড",
+      "give.bank.eyebrow": "ব্যাংক ট্রান্সফার", "give.bank.h": "TFT-এর অ্যাকাউন্টে সরাসরি অনুদান দিন",
+      "give.bank.bankname": "ব্যাংক", "give.bank.accno": "হিসাব নম্বর", "give.bank.accname": "হিসাবের নাম",
+      "give.bank.branch": "শাখা", "give.bank.branchval": "আসাদগেট শাখা, মোহাম্মদপুর, ঢাকা",
+      "give.bank.copy": "কপি", "give.bank.copied": "হিসাব নম্বর কপি করা হয়েছে।",
+      "give.bank.ref": "অনুগ্রহ করে ট্রান্সফারের সাথে রেফারেন্স হিসেবে \"SPARC – Donation / Zakat / Scholarship\" উল্লেখ করুন।",
+      "give.bank.mobile": "বিকাশ/নগদ সংক্রান্ত তথ্য শীঘ্রই যুক্ত করা হবে — এর মধ্যে মোবাইল ব্যাংকিংয়ে অনুদান দিতে চাইলে অনুগ্রহ করে অফিসে যোগাযোগ করুন।",
+      "give.trust.eyebrow": "স্বচ্ছতা ও জবাবদিহিতা", "give.trust.h2": "আমরা প্রতিটি অনুদান যেভাবে পরিচালনা করি",
+      "give.trust.l1": "দাতার সম্মতি ও প্রতিষ্ঠানের নীতিমালা অনুযায়ী অনুদানের ব্যবহার নির্ধারিত হয়।",
+      "give.trust.l2": "প্রয়োজনে নির্দিষ্ট Scholarship/Student Support-এর জন্য পৃথক হিসাব ও রেকর্ড রাখা হয়।",
+      "give.trust.l3": "দাতাকে নির্ধারিত সময় অন্তর সংক্ষিপ্ত অগ্রগতি/ব্যবহারের রিপোর্ট দেওয়া হয়।",
+      "give.trust.l4": "যাকাত ও সাধারণ অনুদান পৃথকভাবে হিসাব ও ব্যবস্থাপনা করা হয়।",
+      "give.cta.h": "আপনার একটি সিদ্ধান্ত—একটি শিশুর জন্য নতুন সম্ভাবনার দরজা খুলে দিতে পারে।",
+      "give.cta.p": "Sponsor • Donate • Volunteer • Partner — পরিবার, শিক্ষক, থেরাপিস্ট, চিকিৎসক ও সমাজের সম্মিলিত প্রচেষ্টায় গড়ে উঠেছে SPARC।",
+      "give.cta.btn": "অনুদান নিয়ে যোগাযোগ করুন",
+
+      "dl.eyebrow": "ডাউনলোড", "dl.h1": "বাড়ির জন্য বিনামূল্যে রিসোর্স",
+      "dl.lede": "আমাদের শিক্ষক ও থেরাপি টিমের তৈরি প্রিন্টযোগ্য গাইড ও টেমপ্লেট, যা স্কুলে শেখা বিষয়গুলোর পাশাপাশি ব্যবহার করা যায়।",
+      "dl.tag1": "PDF · ১ পৃষ্ঠা", "dl.tag2": "শীঘ্রই আসছে",
+      "dl.r1.h": "দৈনিক ভিজ্যুয়াল রুটিন সময়সূচি", "dl.r1.p": "বাড়িতে একটি শান্ত, পূর্বানুমানযোগ্য দৈনিক রুটিন গড়ে তোলার জন্য একটি প্রিন্টযোগ্য টেমপ্লেট।",
+      "dl.r2.h": "অভিভাবক গাইড: প্রথম দিন", "dl.r2.p": "প্রথম দিনে আপনার সন্তানকে প্রস্তুত ও স্বস্তিবোধ করাতে সহজ কিছু ধাপ।",
+      "dl.r3.h": "IEP লক্ষ্য ট্র্যাকার", "dl.r3.p": "সন্তানের IEP লক্ষ্যগুলো বাড়িতে অনুসরণ করার জন্য অভিভাবকদের একটি সহজ শিট।",
+      "dl.btn": "PDF ডাউনলোড করুন", "dl.notify": "আমাকে জানান",
+      "dl.toast": "এই রিসোর্সটি শীঘ্রই আসছে — একটু পরে আবার দেখুন।",
+
+      "shop.eyebrow": "শপ", "shop.h1": "বাড়ির জন্য শিক্ষামূলক উপকরণ",
+      "shop.lede": "আমাদের থেরাপিস্টরা সেশনে যেসব উপকরণ ব্যবহার করেন, সেগুলোই এখন অভিভাবকদের জন্য বাড়িতে অনুশীলন চালিয়ে যাওয়ার জন্য পাওয়া যাচ্ছে। কোনো আইটেম বুক করতে অর্ডার-এ ট্যাপ করুন — আমাদের টিম হোয়াটসঅ্যাপ বা ফোনে দাম, প্রাপ্যতা ও ডেলিভারি নিশ্চিত করবে।",
+      "shop.p1.h": "ভিজ্যুয়াল ফ্ল্যাশকার্ড সেট", "shop.p1.p": "৬০টি লেমিনেটেড কার্ড, যাতে আবেগ, দৈনন্দিন বস্তু ও সহজ কাজ অন্তর্ভুক্ত।",
+      "shop.p2.h": "হোম সেন্সরি কিট", "shop.p2.p": "থেরাপিস্ট নির্বাচিত টেক্সচার ও শান্তিদায়ক সেন্সরি টুলের একটি সেট, বাড়িতে ব্যবহারের জন্য।",
+      "shop.p3.h": "প্রি-রাইটিং ওয়ার্কবুক", "shop.p3.p": "নির্দেশিত ট্রেসিং ও ফাইন-মোটর পাতা, আমাদের স্কুলের কারিকুলামের সাথে মিলিয়ে তৈরি।",
+      "shop.p4.h": "দৈনিক রুটিন পিকচার বোর্ড", "shop.p4.p": "পুনরায় ব্যবহারযোগ্য ম্যাগনেটিক বোর্ড, বাড়ির জন্য পরিবর্তনযোগ্য রুটিন কার্ডসহ।",
+      "shop.p5.h": "ফাইন-মোটর টুল সেট", "shop.p5.p": "আমাদের OT সেশনে ব্যবহৃত টুইজার, টং ও থ্রেডিং খেলনা।",
+      "shop.p6.h": "প্রথম শব্দ পিকচার বুক", "shop.p6.p": "প্রাথমিক কথা বলার লক্ষ্য সহায়তায় ব্যবহৃত একটি সহজ ছবি-ও-শব্দ বই।",
+      "shop.order": "হোয়াটসঅ্যাপে অর্ডার করুন",
+      "shop.foot": "দামগুলো নির্দেশক মাত্র এবং পরিবর্তিত হতে পারে। আইটেমগুলো স্কুল অফিস থেকে সরাসরিও সংগ্রহ করা যায়।",
+
+      "contact.eyebrow": "যোগাযোগ", "contact.h1": "আপনার কথা শুনতে আমরা আগ্রহী",
+      "contact.lede": "ভর্তি, ক্যাটাগরি বা আমাদের প্রোগ্রাম সম্পর্কে যেকোনো প্রশ্ন নিয়ে যোগাযোগ করুন — আমাদের টিম অফিস সময়ে উত্তর দেয়।",
+      "contact.lbl.address": "ঠিকানা", "contact.lbl.phone": "ফোন", "contact.lbl.hours": "অফিস সময়", "contact.lbl.follow": "আমাদের অনুসরণ করুন",
+      "contact.form.h": "ভর্তি সংক্রান্ত জিজ্ঞাসা পাঠান",
+      "contact.form.l1": "অভিভাবকের নাম", "contact.form.l2": "সন্তানের নাম ও বয়স", "contact.form.l3": "ফোন নম্বর",
+      "contact.form.l4": "আগ্রহের ক্যাটাগরি (জানা থাকলে)", "contact.form.optnone": "এখনো নিশ্চিত নই",
+      "contact.form.l5": "বার্তা", "contact.form.ph": "আপনার সন্তান সম্পর্কে কিছু লিখুন...",
+      "contact.form.btn": "জিজ্ঞাসা পাঠান",
+      "contact.toast": "ধন্যবাদ — আমরা আপনার জিজ্ঞাসা পেয়েছি এবং শীঘ্রই কল করব।",
+
+      "foot.about": "সাভারে টুগেদার ফর টুমরো লিমিটেড কর্তৃক প্রতিষ্ঠিত একটি অলাভজনক প্রি-স্কুল ও অটিজম রিসার্চ সেন্টার।",
+      "foot.explore": "এক্সপ্লোর", "foot.resources": "রিসোর্স", "foot.fb": "ফেসবুক পেজ",
+      "foot.copy": "© ২০২৬ শিশুনীড় প্রি-স্কুল অ্যান্ড অটিজম রিসার্চ সেন্টার · টুগেদার ফর টুমরো লিমিটেড-এর একটি প্রকল্প"
+    }
+  };
+
+  const originalEn = new Map(); // el -> original english text
+  let currentLang = 'en';
+
+  function t(key){
+    if(translations[currentLang] && translations[currentLang][key] !== undefined) return translations[currentLang][key];
+    if(translations.en[key] !== undefined) return translations.en[key];
+    return key;
+  }
+
+  function cacheOriginals(){
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      if(!originalEn.has(el)) originalEn.set(el, el.textContent);
+    });
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+      if(!el.dataset.enPh) el.dataset.enPh = el.getAttribute('placeholder') || '';
+    });
+  }
+
+  function setLang(lang){
+    currentLang = lang;
+    document.body.classList.toggle('lang-bn', lang === 'bn');
+    document.documentElement.lang = lang;
+
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      if(lang === 'en'){
+        el.textContent = originalEn.get(el);
+      } else {
+        const val = translations.bn[key];
+        if(val !== undefined) el.textContent = val;
+      }
+    });
+
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+      const key = el.getAttribute('data-i18n-placeholder');
+      if(lang === 'en'){
+        el.setAttribute('placeholder', el.dataset.enPh);
+      } else {
+        const val = translations.bn[key];
+        if(val !== undefined) el.setAttribute('placeholder', val);
+      }
+    });
+
+    document.getElementById('langEnBtn').classList.toggle('active', lang === 'en');
+    document.getElementById('langBnBtn').classList.toggle('active', lang === 'bn');
+  }
+
+  // ---- Navigation ----
+  const pages = document.querySelectorAll('.page');
+  const navBtns = document.querySelectorAll('[data-nav]');
+  const navLinks = document.getElementById('navLinks');
+  const menuToggle = document.getElementById('menuToggle');
+
+  function goTo(id, push=true){
+    pages.forEach(p => p.classList.toggle('active', p.id === id));
+    document.querySelectorAll('.navlinks button').forEach(b => b.classList.toggle('active', b.dataset.nav === id));
+    navLinks.classList.remove('open');
+    window.scrollTo({top:0, behavior:'instant' in window ? 'instant' : 'auto'});
+    if(push) history.pushState({page:id}, '', '#' + id);
+  }
+
+  navBtns.forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      goTo(btn.dataset.nav);
+    });
+  });
+
+  menuToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+
+  window.addEventListener('popstate', (e) => {
+    const id = (e.state && e.state.page) || location.hash.replace('#','') || 'home';
+    goTo(id, false);
+  });
+
+  window.addEventListener('DOMContentLoaded', () => {
+    cacheOriginals();
+    const initial = location.hash.replace('#','');
+    if(initial && document.getElementById(initial)) goTo(initial, false);
+  });
+
+  // ---- Toast ----
+  function showToast(msg){
+    const el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    setTimeout(() => el.classList.remove('show'), 3200);
+  }
+
+  function copyText(text, btn){
+    navigator.clipboard.writeText(text).then(() => {
+      showToast(t('give.bank.copied'));
+    }).catch(() => {
+      showToast(text);
+    });
+  }
+
+  async function handleFormSubmit(e){
+    e.preventDefault();
+    const form = e.target;
+    const btn = form.querySelector('button[type="submit"]');
+    const origText = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = currentLang === 'bn' ? 'পাঠানো হচ্ছে...' : 'Sending...';
+
+    try {
+      const res = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body: new FormData(form)
+      });
+      const data = await res.json();
+      if (data.success) {
+        showToast(t('contact.toast'));
+        form.reset();
+      } else {
+        showToast(currentLang === 'bn' ? 'দুঃখিত, আবার চেষ্টা করুন।' : 'Something went wrong. Please call us directly.');
+      }
+    } catch (err) {
+      showToast(currentLang === 'bn' ? 'নেটওয়ার্ক সমস্যা, আবার চেষ্টা করুন।' : 'Network error. Please try again.');
+    } finally {
+      btn.disabled = false;
+      btn.textContent = origText;
+    }
+  }
+
+  // ---- Embedded PDF downloads (self-contained file, no server needed) ----
+  document.getElementById('dl-routine').href = "data:application/pdf;base64,JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUiAvRjMgNCAwIFIKPj4KZW5kb2JqCjIgMCBvYmoKPDwKL0Jhc2VGb250IC9IZWx2ZXRpY2EgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YxIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKMyAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYS1Cb2xkIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMiAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjQgMCBvYmoKPDwKL0Jhc2VGb250IC9IZWx2ZXRpY2EtT2JsaXF1ZSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjMgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iago1IDAgb2JqCjw8Ci9Db250ZW50cyA5IDAgUiAvTWVkaWFCb3ggWyAwIDAgNTk1LjI3NTYgODQxLjg4OTggXSAvUGFyZW50IDggMCBSIC9SZXNvdXJjZXMgPDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1hZ2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2JqCjYgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA4IDAgUiAvVHlwZSAvQ2F0YWxvZwo+PgplbmRvYmoKNyAwIG9iago8PAovQXV0aG9yIChcKGFub255bW91c1wpKSAvQ3JlYXRpb25EYXRlIChEOjIwMjYwOTExMTY1NTQ4KzAwJzAwJykgL0NyZWF0b3IgKFwodW5zcGVjaWZpZWRcKSkgL0tleXdvcmRzICgpIC9Nb2REYXRlIChEOjIwMjYwOTExMTY1NTQ4KzAwJzAwJykgL1Byb2R1Y2VyIChSZXBvcnRMYWIgUERGIExpYnJhcnkgLSBcKG9wZW5zb3VyY2VcKSkgCiAgL1N1YmplY3QgKFwodW5zcGVjaWZpZWRcKSkgL1RpdGxlIChcKGFub255bW91c1wpKSAvVHJhcHBlZCAvRmFsc2UKPj4KZW5kb2JqCjggMCBvYmoKPDwKL0NvdW50IDEgL0tpZHMgWyA1IDAgUiBdIC9UeXBlIC9QYWdlcwo+PgplbmRvYmoKOSAwIG9iago8PAovRmlsdGVyIFsgL0FTQ0lJODVEZWNvZGUgL0ZsYXRlRGVjb2RlIF0gL0xlbmd0aCAxODA0Cj4+CnN0cmVhbQpHYXRtPDlsbyZJJkFAQzJtLFpNQyk0U0dJJCdNajA6NlYobUxXIWZaNmVxaTQ1cEJmcjplOGBkcmQ+VFU4OnF0QUFtQ0Q6UTNiLlpJRnFnKl07Ll5dNmdhbnEiN1RMckRhLidrJSREPyVodCYjZSUpNDBybWtdOFgjLCtPKChDV1kuNzpRcSkqKTpqRkxGYF9IQHJYbl1OOEs1QElLN29FTCxzJGUicjIoJyI5VixQJC0lcFRxMFNNRyNQXWdRR0h1YExda2QxOl8wKTNHamZWRmArbyk+YSlhaVg5SU5HOSRAWWArQSpwJF45OU4jWklZKVNnMidtUzVoJCxgczZkMy1BR2pSOixbKSEyWD1YbiZjW01hQl8pMlZVUFZwZDtyLlFQVztWMzMvP2pnPE0/J3AkMFYkMk5bMF9KZkRdclxCYVkrZ1FiQjJuPjAkKlJWPydDMDV1S2hISUshMklcZ2QqWCMsSCU8QXBrR1laZCIvckchZUpuYURPLChESEdSJXBmZVM1R1s2LTVYXjRBZV0xZywyL0wnaFc1aSNZblkoTCE7c0hmaWdwaXFQcV81MD1sWGdmNWIkIyYhYU4hckJtIXBfI0NMYyxwLjkiM29JWDd1RmRtOSJiTHRJZHJwSCgjJV81O2VGRWdePjkub2gwUlR1ZXVuMkFBdSs8U0NFYSVIcGZFUDpOSTo4N2YnQl5yXlUnKWRPbWBGaCxZXShhQFVGYiI8YzZbYV1ZT2AxWCJGb1I4c3A7WjE4a3BsSDlxaks1LDByaDQoL1c1OGkkOWExajlXdXM5QUldWXApYk1HJDVGOCExS2VuOzRnaj8+NktwZStcKjh1YTFSMSVUUlU6Kj5JaFt0aypwKltII1dNZWNGR1AqZiRZJzlkVUFjcCJWLVtRS2xIISxJUzJdKEFiLzU4N0c+Ii5vW25ZdCdDcjUuU1gsTDJlQ2s1VnJXJEItJjpII2ozJDJKcnJCVUslMWdhLHBTMEdOITBNNGJjLysxVDkzYjBqckcsNWBBKmhWbC1NUWAuKWciSVh1MWdwKHRoXEA3bWw6MFE9aGsyRW9AVmMyQTwyKWpycnNBTVxENEMzMVtYaElkUyopbSFYRmhoQihoSCkybWI/Q2UiTFckOD9OVD9aOFpgUEMyRF5rNy8mIzQ8dTBqaVwvXyxeV1crYWoiYGVRLVIiRCcxQEtBTWcpcTBkRU1fXSMiJENMODcnLk8jTllBYD5gRF9GMVRncSkyaixiLj1ZM3BldGhvRSxLI0UmNypARDleNztgUWcoQGlTYjAsOTFDODRWQScwRVVjK0dNMVs8OF9JOSphTi5bMUg6SXMzLDtEdW83WTErOXA9ODxbPilSTGxiXzZLdSJFLmw0alxAUDBpaTJyIU5PLCJNNjpaVUZATkdvYHUqb1olJDJ0RzoyJHMuK3FfYSpydS8yMiMvKS9POT5lOWw0Z2BhW29sKmNoJG5iOjxxV0FtUTxDTjhrJ1lbV1JCM1lWbjY/UTcmbUIpci0iNnFub2NfMUdyNkBNS1E3OTBNRU9eKlNkJSltZD4wTmgsIlhIL2tkKTFOVi90NDxjZ1hgPTluLVs2M2wjJG9xOj8ha0AwSD00ZiNeTz5ZSSotSlwlbytfL3IkYlVxYSE5JXM7QTYuI2E1T0AsMEMhNEUpTytuVVFXSltAbU0tITtfI0E6aDxNZjxfRUQoQk1TLDglNGVPVkZ1OiVjPU0hVE88Zj03dVQhIktMJjstXW87VSdVI0FBNGFHI2JSQDg2SmNoN0NiO3AyXzYsMWRUXkdkJTBQMEA2bCRXYjlYWkBqWUU1Ijs7QyM1J0lLLDVwNkI8Q1VUZzU8SkRNXThgYCRyXmhNRUprKyhdW3JRPypjKDZvSSR0I29IcD9iO2ZUQUZpa21FbWc9ZDo/KSRhaGJHYSUidD40T0JDbGtxPjpDOS1eczdeTTxKUm04PmlmXFNHMUNsSzdjKDcxZklYTW11YD8+I19BK2BnMTpCLis+SC5jJlpeZ0UtXHUzNHU8LjpTXyZqOFc0I2hUMGlqXC9DSzZrXEFjZDE2ZVdlbi5hU2M2bEAmX1RWXjosSnNEM0liZGlCUHA+O3BIQk1fdExFWiY7clxAQHFuZCxBRCtfSGkiMSRMKyY0W2wwSFleXSEiW3AmQC8tcT8+WzFSa11aMDg2S1Ekc2cwJGgibD9KNTpHMm48YHVAZCtVUT5yLS4oUTosNiI8N200W0RPLnVOY1xKU2xnczYyXVNiVmMyR0ljMjdVJUpkPmUuWC9LZic1QUhiTWJMR0g3TExrIylPbEhFZFwvRG5rTjR1bjMzJkZuc2pgOjpbTkg3JUNtVERUV3MkVnBfNy9iIytUX2ZZQSdzNlwwZFVBI0sxbXJGVH4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgMTAKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMTIgMDAwMDAgbiAKMDAwMDAwMDIxOSAwMDAwMCBuIAowMDAwMDAwMzMxIDAwMDAwIG4gCjAwMDAwMDA0NDYgMDAwMDAgbiAKMDAwMDAwMDY0OSAwMDAwMCBuIAowMDAwMDAwNzE3IDAwMDAwIG4gCjAwMDAwMDA5OTcgMDAwMDAgbiAKMDAwMDAwMTA1NiAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAKWzwzNjYzMmM2NTM0MGI1NDljMDlmNTM1Y2I5MWUwYTQ3Yz48MzY2MzJjNjUzNDBiNTQ5YzA5ZjUzNWNiOTFlMGE0N2M+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDcgMCBSCi9Sb290IDYgMCBSCi9TaXplIDEwCj4+CnN0YXJ0eHJlZgoyOTUxCiUlRU9GCg==";
+  document.getElementById('dl-firstday').href = "data:application/pdf;base64,JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUiAvRjMgNCAwIFIKPj4KZW5kb2JqCjIgMCBvYmoKPDwKL0Jhc2VGb250IC9IZWx2ZXRpY2EgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YxIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKMyAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYS1Cb2xkIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMiAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjQgMCBvYmoKPDwKL0Jhc2VGb250IC9IZWx2ZXRpY2EtT2JsaXF1ZSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjMgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iago1IDAgb2JqCjw8Ci9Db250ZW50cyA5IDAgUiAvTWVkaWFCb3ggWyAwIDAgNTk1LjI3NTYgODQxLjg4OTggXSAvUGFyZW50IDggMCBSIC9SZXNvdXJjZXMgPDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1hZ2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2JqCjYgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA4IDAgUiAvVHlwZSAvQ2F0YWxvZwo+PgplbmRvYmoKNyAwIG9iago8PAovQXV0aG9yIChcKGFub255bW91c1wpKSAvQ3JlYXRpb25EYXRlIChEOjIwMjYwOTExMTY1NTQ4KzAwJzAwJykgL0NyZWF0b3IgKFwodW5zcGVjaWZpZWRcKSkgL0tleXdvcmRzICgpIC9Nb2REYXRlIChEOjIwMjYwOTExMTY1NTQ4KzAwJzAwJykgL1Byb2R1Y2VyIChSZXBvcnRMYWIgUERGIExpYnJhcnkgLSBcKG9wZW5zb3VyY2VcKSkgCiAgL1N1YmplY3QgKFwodW5zcGVjaWZpZWRcKSkgL1RpdGxlIChcKGFub255bW91c1wpKSAvVHJhcHBlZCAvRmFsc2UKPj4KZW5kb2JqCjggMCBvYmoKPDwKL0NvdW50IDEgL0tpZHMgWyA1IDAgUiBdIC9UeXBlIC9QYWdlcwo+PgplbmRvYmoKOSAwIG9iago8PAovRmlsdGVyIFsgL0FTQ0lJODVEZWNvZGUgL0ZsYXRlRGVjb2RlIF0gL0xlbmd0aCAxNjMyCj4+CnN0cmVhbQpHYXUwRGdNWiUwJ1JcNS5TPlM4TDMqTU5XPWNfNk9HOG0yaEBXWUhpMD00LD9YPGw3L2pnYWExRz1da1pIZVlvMjVgNmJpL15gUyVTMmlxbE45OW5EbVZncW5daXJrLUdEbUI6amRLOWM3J3NWI1wnJ1tvMCVfajU6NGtQOycyQyI1WXE0I2Q0a3BOTFIuPDU2SjdqZGNSLEtwXUJiWEtJP0pxNzxCYzkrRF8lYEY3Z2VQXHJTYCcoUG0hSTlLRj0wTHNUWEYzZFk5XmVbU2EjQnUzNHRwR24kTiMvIXIzIWFycnNmWi1YYjUzQTNrJXBBOFdfYURKbFlaLjo/IjJrQlAqLk1jNzk/NWEyOig/IWBfb0ZPc0klO2hdPTxbXEF0JkRzMmNEUGpVJjVXYS4sZDglNSRHSCk1WFhocE0sIj0vSCEpLD1SciNvR1pWS2gkRUw0MzxASD5PNUghNzVyT0xfJkkhMEM2bitsUk4wP1tDZGJYZVllaWZfI0JZYWJxKEVrdWxGVDouVlA6U2FIZTIqMGFaO0BmbWMnRjYsMCxScCdAX0lwOTcrK0JpODlDREtQbEsmYDhdKj9mNDxzYmFLJzgkS0YzLlBOJjNSMFJWNTorTCxaXTZDZG5nJzJDVXA/MCoiN1oyOjdCU1U9Qj9CakNobCYrWFohMGE/Sj1fSjBZbiVJMHFUSFpMVUcqMGVCL3RlYlAidVhOcSxmbSJXMiYraC50R1NmKVZpbC9tOEhINlBOUjxfTDU0KSUialg5Y0pWYWEpbHBBWzwzNjpybFhrIic3SjN0VnI/OTY9VTk5KD5AJWpjPWQ7RUxgbWlAbUUtLUB0OyFGVFs/NT1yQ0smY0klWVMqV087VlJBRU8+PlFSN1olS0FeLm5SLVRIWV1bSVppMTZjRU9xT0VrQzMrSWVoLk9SaDZoNEAjU15XNm9HJFJyXTlZc0RDWHIwZSxYYnBkK0pVTVBVazFBT0M/ZnU+LDE0PDRIQClMP2xTNDlOYVokO0NXSEdJLDgwQC5SZzVFLCVcUGhWJTI5UFBeQzJfRiVVWVVbUEwydFw5cmNvbEYhVGojTi0yWVJzL2hFVGFiNyxCMj4raDMrTFhOUERjXzpMbzU1KFtDW2ksJjYmVTJXZSxdXVwlUCMhIkI9Z1RURUNnQG1oYjlKRShrRFJEPDs6cDYtRjlpOEAkWSJvWCxUSVRPaVxdIyFrWGZESG9WOEgkLDJIOjItKl1AXCI6RFk/SUg8PD5GdWt0JSdXbSRhZzhDUG1cOjBKUjdOcWE8RDBzJzJvYHV0bm9NUFNBa0c/LUBKbG1BJl9eSCg/RmcsJHVXL2ZFLENpU1FNL2FGIkxEKl1JWTc8YmZAR1B0NV42PywoVjxeKHFKSiEqOzMscVNQbTFuTStqTFVNYDAkYCg/MCRoMyRoXSxdXFMvX3NrQlU1LW8mRGY2XygzMW0udTVpIylEKTw3IzpiSiRFJTRLaE5CZE8tUjM+QExmbkZfUCVjb15CQj9ickpSIVdaZ2FZXmdGRCJlVUYiUTgpWys7bWAkTVBSJiNyQnMkbi8nL2lZQGFEZiNTVVloS0YvZElkNmFEKVZGQGJyT1FPYEs7QSZrMGhdRztHKFsiKkchMy5eZGNZVEVJREJXUk1UMGInI0ovLjVcdUQhSS87Qy9YX19KIWchWlg5KWpvWkdBVWshIilbV24wcyRlRURuWlJEb2goXDNwQlVoRVhnS0tOcGlQY1dsb0JAJ0NOdUlEIUVWYFZiPFNuLDVcdChwbyE6O2lmXURSTFFTc1JyTlloUVIiXVJfMi0hc01fWFUiMUc6bkg+J2xOKi9kISUiUU5WIVQ5SWY6TUIhJV8qYWA8O19MSE1VT0JsVUkpX3JGalFVPGdLakheMCJlOS1UYEtiJClGSFIpSUVCTTwrR1A3b1dZPCZdIzEmJjAvR0hbLWslbTMvWD91XihmJjReTD5BUiJMOUtLREVXR2Q+aHFtI1M5VWVDXXEtQmA0RjdHZ2NLUyo7K2cmKy5mR25uZkoxc2Q4RWFxR1s4c2wiYzRnZFMrU09gKTwvLlkxbjVrKHA8OD42YSxLSCpVWmM9XlZAamhmYFBPJXFJLTMkaVBCZSJfaHQuUFIoQFo+YVpCLjRoM2UuIkFNKFxjM18pUShrfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCAxMAowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDExMiAwMDAwMCBuIAowMDAwMDAwMjE5IDAwMDAwIG4gCjAwMDAwMDAzMzEgMDAwMDAgbiAKMDAwMDAwMDQ0NiAwMDAwMCBuIAowMDAwMDAwNjQ5IDAwMDAwIG4gCjAwMDAwMDA3MTcgMDAwMDAgbiAKMDAwMDAwMDk5NyAwMDAwMCBuIAowMDAwMDAxMDU2IDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDMxMmRhMTVjOTMxNmNlYzM5Yzc2Yjg5MWUwYTY3YWE0PjwzMTJkYTE1YzkzMTZjZWMzOWM3NmI4OTFlMGE2N2FhND5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNyAwIFIKL1Jvb3QgNiAwIFIKL1NpemUgMTAKPj4Kc3RhcnR4cmVmCjI3NzkKJSVFT0YK";
+</script>
+
+</body>
+</html>
